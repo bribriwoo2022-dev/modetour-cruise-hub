@@ -40,6 +40,8 @@ em,i{font-style:normal}
  background:linear-gradient(180deg,rgba(6,19,37,.74) 0%,rgba(6,19,37,.44) 30%,rgba(6,19,37,.52) 52%,rgba(6,19,37,.66) 74%,rgba(6,19,37,.94) 100%)}
 .hero-in{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
  text-align:center;color:#fff;padding:120px 24px 150px}
+.hero-in::before{content:"";position:absolute;inset:0;z-index:-1;
+ background:linear-gradient(180deg,transparent 12%,rgba(6,19,37,.46) 28%,rgba(6,19,37,.44) 72%,transparent 86%)}
 .eyebrow{font-size:15.0px;font-weight:700;letter-spacing:.14em;color:var(--cyan)}
 .kicker{font-size:19.0px;font-weight:700;margin-top:14px;color:rgba(255,255,255,.94);letter-spacing:.02em}
 .hero h1{font-size:clamp(56px,6.6vw,96px);font-weight:900;letter-spacing:-.055em;line-height:1.04;margin:10px 0 0;
