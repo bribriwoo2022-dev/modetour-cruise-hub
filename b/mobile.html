@@ -76,9 +76,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .mmeta b{font-weight:800}
 .mfig{margin-top:18px;aspect-ratio:4/3;overflow:hidden}
 .mfig img{width:100%;height:100%;object-fit:cover}
-.mship{background:var(--navy);color:#fff;padding:34px 0}
-.mship .mkick{color:#8FC5EE}
-.mship .mkick::before{background:#8FC5EE}
+.mship-band{background:var(--navy);color:#fff;padding:34px 0}
+.mship-band .mkick{color:#8FC5EE}
+.mship-band .mkick::before{background:#8FC5EE}
 .mname{font-size:22px;font-weight:900;letter-spacing:-.04em;margin-top:10px}
 .mdesc{color:rgba(255,255,255,.76);font-size:13px;line-height:1.82;margin-top:8px}
 .mfig2{margin-top:14px;aspect-ratio:16/10;overflow:hidden}
@@ -122,7 +122,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .mcard-fig img{width:100%;height:100%;object-fit:cover}
 .mcard-b{padding:14px 15px 16px}
 .mcard-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.mship{font-size:9.5px;letter-spacing:.16em;color:var(--ac);font-weight:700}
+.mcard-ship{font-size:9.5px;letter-spacing:.16em;color:var(--ac);font-weight:700}
 .mtag{font-size:9.5px;letter-spacing:.14em;font-weight:800;color:var(--ac)}
 .mtitle{font-size:18px;font-weight:900;letter-spacing:-.04em;line-height:1.28;margin-top:5px}
 .msub{font-size:11.5px;color:var(--grey);margin-top:4px}
@@ -203,7 +203,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
     </div>
   </section>
 
-  <section class="mship">
+  <section class="mship-band">
     <div class="mw">
       <p class="mkick">THE SHIP</p>
       <h3 class="mname">아도라 메디테라니아호</h3>
@@ -250,7 +250,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/med.jpg" alt="코스타 토스카나호" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">COSTA · 대한항공</p><span class="mtag">HIGH-CLASS</span></div>
+          <div class="mcard-top"><p class="mcard-ship">COSTA · 대한항공</p><span class="mtag">HIGH-CLASS</span></div>
           <h3 class="mtitle">서부지중해 코스타 크루즈</h3>
           <p class="msub">9박 11일 · 이탈리아 · 남프랑스 · 스페인 · 시칠리아</p>
           <div class="mbuy">
@@ -270,7 +270,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/nordic.jpg" alt="MSC 유리비아호" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">MSC · 유리비아호</p><span class="mtag">HIGH-CLASS</span></div>
+          <div class="mcard-top"><p class="mcard-ship">MSC · 유리비아호</p><span class="mtag">HIGH-CLASS</span></div>
           <h3 class="mtitle">북유럽 피오르드 MSC 크루즈</h3>
           <p class="msub">8박 10일 · 덴마크 · 노르웨이 · 독일</p>
           <div class="mbuy">
@@ -290,7 +290,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/meddeck.jpg" alt="지중해를 향한 선상 선데크" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">ROYAL CARIBBEAN · 대한항공</p><span class="mtag">BEST</span></div>
+          <div class="mcard-top"><p class="mcard-ship">ROYAL CARIBBEAN · 대한항공</p><span class="mtag">BEST</span></div>
           <h3 class="mtitle">동부지중해 로얄캐리비안 크루즈</h3>
           <p class="msub">11일 · 이탈리아 · 그리스 · 튀르키예</p>
           <div class="mbuy">
@@ -319,7 +319,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/alaska.jpg" alt="글레이셔 베이를 항해하는 노르웨이지언 앙코르호" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">NCL · 노르웨이지언 앙코르호</p><span class="mtag">BEST</span></div>
+          <div class="mcard-top"><p class="mcard-ship">NCL · 노르웨이지언 앙코르호</p><span class="mtag">BEST</span></div>
           <h3 class="mtitle">알래스카 NCL 크루즈</h3>
           <p class="msub">10일 · 시애틀 · 3대 기항지 · 글레이셔 베이 국립공원</p>
           <div class="mbuy">
@@ -339,7 +339,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/westus.jpg" alt="미서부 4대 캐년과 크루즈" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">ROYAL CARIBBEAN · 대한항공</p></div>
+          <div class="mcard-top"><p class="mcard-ship">ROYAL CARIBBEAN · 대한항공</p></div>
           <h3 class="mtitle">미서부 4대 캐년 &amp; 로얄캐리비안 크루즈</h3>
           <p class="msub">10일 · 4대 캐년 · 멕시코 크루즈 · LA 시티투어</p>
           <div class="mbuy">
@@ -368,7 +368,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/hawaii.jpg" alt="하와이 바다에 정박한 프라이드 오브 아메리카호" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">NCL · 프라이드 오브 아메리카호</p><span class="mtag">BEST</span></div>
+          <div class="mcard-top"><p class="mcard-ship">NCL · 프라이드 오브 아메리카호</p><span class="mtag">BEST</span></div>
           <h3 class="mtitle">하와이 NCL 크루즈</h3>
           <p class="msub">10일 · 호놀룰루 · 마우이 · 힐로 · 코나 · 카우아이</p>
           <div class="mbuy">
@@ -388,7 +388,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/tahiti.jpg" alt="보라보라의 폴 고갱호" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">PAUL GAUGUIN · 폴 고갱호</p><span class="mtag">LUXURY</span></div>
+          <div class="mcard-top"><p class="mcard-ship">PAUL GAUGUIN · 폴 고갱호</p><span class="mtag">LUXURY</span></div>
           <h3 class="mtitle">타히티 폴 고갱 럭셔리 크루즈</h3>
           <p class="msub">11일 · 타히티 · 보라보라 · 라이아테아 · 무레아</p>
           <div class="mbuy">
@@ -417,7 +417,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/nav.jpg" alt="로얄캐리비안 네비게이터호" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">ROYAL CARIBBEAN · 네비게이터호</p><span class="mtag">BEST</span></div>
+          <div class="mcard-top"><p class="mcard-ship">ROYAL CARIBBEAN · 네비게이터호</p><span class="mtag">BEST</span></div>
           <h3 class="mtitle">싱가포르 · 페낭 · 푸켓 크루즈</h3>
           <p class="msub">7일 · 싱가포르 · 페낭 · 푸켓</p>
           <div class="mbuy">
@@ -437,7 +437,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/genting.jpg" alt="겐팅드림호" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">GENTING DREAM · 겐팅드림호</p><span class="mtag">NEW</span></div>
+          <div class="mcard-top"><p class="mcard-ship">GENTING DREAM · 겐팅드림호</p><span class="mtag">NEW</span></div>
           <h3 class="mtitle">싱가포르 · 말라카 크루즈</h3>
           <p class="msub">5일 · 싱가포르 · 말라카 · 발코니 2박</p>
           <div class="mbuy">
@@ -457,7 +457,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/disney.jpg" alt="디즈니 어드벤처호" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">DISNEY CRUISE LINE · 디즈니 어드벤처호</p><span class="mtag">FAMILY</span></div>
+          <div class="mcard-top"><p class="mcard-ship">DISNEY CRUISE LINE · 디즈니 어드벤처호</p><span class="mtag">FAMILY</span></div>
           <h3 class="mtitle">디즈니 어드벤처 싱가포르 크루즈</h3>
           <p class="msub">6일 · 싱가포르 1박 · 전일 해상 · 오션 베란다</p>
           <div class="mbuy">
@@ -477,7 +477,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <article class="mcard">
         <figure class="mcard-fig"><img src="../assets/changjiang.jpg" alt="장강삼협 협곡을 지나는 비스타 크루즈" loading="lazy"></figure>
         <div class="mcard-b">
-          <div class="mcard-top"><p class="mship">VISTA CRUISES · 비스타 크루즈</p><span class="mtag">RIVER</span></div>
+          <div class="mcard-top"><p class="mcard-ship">VISTA CRUISES · 비스타 크루즈</p><span class="mtag">RIVER</span></div>
           <h3 class="mtitle">장강삼협 크루즈</h3>
           <p class="msub">6일 · 충칭 · 장강삼협 · 협곡 파노라마</p>
           <div class="mbuy">
