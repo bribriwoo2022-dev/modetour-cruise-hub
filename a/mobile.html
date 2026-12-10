@@ -3,496 +3,540 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>2027 크루즈 컬렉션 | 모두투어 (모바일)</title>
-<meta name="description" content="모두투어 전세 크루즈 '모두의 크루즈'와 유럽·미주·폴리네시아·아시아까지, 2027년 열한 개의 항해.">
-<meta name="theme-color" content="#FAF7F1">
+<title>모두의 크루즈 | 2027 크루즈 기획전</title>
+<meta name="description" content="2027년 5월과 10월, 모두투어 전세 크루즈 5박 6일. 유럽·미주·동남아·중국 크루즈를 정가로 안내합니다.">
+<meta name="theme-color" content="#0B1F3A">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{
-  --paper:#FAF7F1; --white:#fff; --stone:#EFE8DC; --ink:#161614; --muted:#6F685D;
-  --line:rgba(22,22,20,.13); --marine:#173F4B; --terra:#B4552F;
-  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Malgun Gothic",sans-serif;
-}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;
-  letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;padding-bottom:74px}
+body{margin:0;background:#fff;color:var(--ink);
+ font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Malgun Gothic",sans-serif;
+ font-size:16.0px;line-height:1.78;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;
+ -webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-h1,h2,h3,p,ul,figure,dl,dd,dt{margin:0;padding:0}
-ul{list-style:none}
-button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-.mw{width:calc(100% - 36px);margin:0 auto}
-.mnav{position:sticky;top:0;z-index:50;background:rgba(250,247,241,.95);backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line)}
-.mnav-in{width:calc(100% - 36px);margin:0 auto;height:56px;display:flex;align-items:center;justify-content:space-between}
-.mbrand{font-weight:800;font-size:13px;letter-spacing:.18em}
-.mbrand i{font-style:normal;font-weight:500;font-size:9.5px;letter-spacing:.2em;color:var(--muted);margin-left:6px}
-.mnav-r{display:flex;align-items:center;gap:12px;font-size:11.5px}
-.mnav-r a.pc{color:var(--muted);border-bottom:1px solid var(--line)}
-.mnav-r a.tel{font-weight:700;font-size:13px}
-.mhero{padding:34px 0 0}
-.meye{font-size:10.5px;letter-spacing:.22em;font-weight:700;color:var(--terra)}
-.meye span{color:var(--muted);margin-left:8px;letter-spacing:.16em}
-.mhero h1{font-size:34px;line-height:1.22;letter-spacing:-.045em;font-weight:800;margin-top:14px}
-.mhero h1 em{font-style:normal;color:var(--terra)}
-.mlead{margin-top:16px;font-size:14.5px;line-height:1.85;color:var(--ink2,#2C2B27)}
-.mlead b{font-weight:700}
-.mcta{display:flex;flex-direction:column;gap:10px;margin-top:22px}
-.m-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:var(--paper);
-  padding:14px 18px;font-size:14px;font-weight:700}
-.m-btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(22,22,20,.24)}
-.mstage{margin-top:26px;position:relative;aspect-ratio:4/3.05;overflow:hidden;background:var(--stone)}
-.mfr{position:absolute;inset:0;opacity:0;transition:opacity .7s ease}
-.mfr.on{opacity:1}
-.mfr img{width:100%;height:100%;object-fit:cover}
-.mspots{display:flex;gap:14px;overflow-x:auto;padding:12px 2px 16px;scrollbar-width:none}
-.mspots::-webkit-scrollbar{display:none}
-.mspot{font-size:12px;color:var(--muted);white-space:nowrap;padding-bottom:3px;border-bottom:1px solid transparent}
-.mspot.on{color:var(--ink);font-weight:700;border-color:var(--ink)}
-.mindex{border-top:1px solid var(--line)}
-.mindex a{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}
-.mindex a span{font-size:10.5px;letter-spacing:.1em;color:var(--terra);font-weight:700;padding-top:3px}
-.mindex a b{font-size:15px;font-weight:700}
-.mindex a em{grid-column:2;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:-2px}
-.msec{padding:44px 0}
-.msec.white{background:var(--white)}
-.msec.stone{background:var(--stone)}
-.mkick{font-size:10.5px;letter-spacing:.22em;font-weight:700;color:var(--terra)}
-.mh2{font-size:25px;line-height:1.3;letter-spacing:-.04em;font-weight:800;margin-top:10px;text-wrap:balance}
-.msub{color:var(--muted);font-size:14px;margin-top:10px;line-height:1.75}
-.mdates{display:grid;gap:0;margin-top:20px}
-.mdates div{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
-.mdates div:last-child{border-bottom:1px solid var(--line)}
-.mdates span{font-size:10.5px;letter-spacing:.16em;color:var(--terra);font-weight:700}
-.mmeta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:12.5px;color:var(--muted)}
-.mmeta b{color:var(--ink);font-weight:700;margin-left:4px}
-.mstory{margin-top:18px;display:grid;gap:10px}
-.mstory p{font-size:14.5px;line-height:1.88;color:var(--ink2,#2C2B27)}
-.mstory p:nth-child(n+2){display:none}
-.mpano{margin-top:22px;aspect-ratio:4/3;overflow:hidden}
-.mpano img{width:100%;height:100%;object-fit:cover}
-.mcap{margin-top:8px;font-size:11.5px;color:var(--muted)}
-.mship{background:var(--marine);color:#F3EEE4;padding:40px 0}
-.mship .mkick{color:#9EC3C9}
-.mship-fig{aspect-ratio:16/10;overflow:hidden;margin-top:16px}
-.mship-fig img{width:100%;height:100%;object-fit:cover}
-.mship-name{font-size:23px;font-weight:800;letter-spacing:-.04em;margin-top:16px}
-.mship-desc{font-size:13.5px;line-height:1.85;color:rgba(243,238,228,.78);margin-top:8px}
-.mspecs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px 10px;margin-top:18px;padding-top:16px;
-  border-top:1px solid rgba(243,238,228,.22)}
-.mspecs span{display:block;font-size:10px;letter-spacing:.1em;color:rgba(243,238,228,.6)}
-.mspecs b{display:block;font-size:16px;font-weight:700;margin-top:2px}
-.mitin{margin-top:16px;border-top:1px solid var(--line)}
-.mit{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
-.mit-d{font-size:11px;color:var(--terra);font-weight:700;padding-top:2px}
-.mit b{font-size:15px;font-weight:700;display:block}
-.mit span{font-size:12.5px;color:var(--muted)}
-.mit.sea{background:rgba(23,63,75,.045)}
-.mrz{margin-top:16px;display:grid;gap:0}
-.mrz li{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line)}
-.mrz li:last-child{border-bottom:1px solid var(--line)}
-.mrz li>span{font-size:10.5px;color:var(--terra);font-weight:700;padding-top:3px}
-.mrz b{font-size:14.5px;font-weight:700}
-.mrz p{font-size:12.5px;color:var(--muted);margin-top:1px}
-.mcabs{margin-top:16px;border-top:1px solid rgba(22,22,20,.16)}
-.mcabs li{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;padding:14px 0;
-  border-bottom:1px solid rgba(22,22,20,.16)}
-.mcabs b{font-size:15px;font-weight:700;display:block}
-.mcabs span{font-size:12px;color:var(--muted)}
-.mcabs p{font-size:19px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
-.mcabs em{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:600}
-.msuite{margin-top:16px;display:grid;gap:0}
-.msuite li{padding:11px 0;border-top:1px solid rgba(22,22,20,.16);font-size:13px}
-.msuite li:last-child{border-bottom:1px solid rgba(22,22,20,.16)}
-.msuite b{display:block;font-size:13.5px;font-weight:700}
-.msuite span{color:var(--muted)}
-.mcare{margin-top:10px}
-.mcare li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid rgba(22,22,20,.16);font-size:12.5px}
-.mcare b{font-weight:700}
-.mcare span{color:var(--muted);text-align:right}
-.mreg{padding-top:40px}
-.mreg-no{font-size:10.5px;letter-spacing:.2em;color:var(--ac);font-weight:700}
-.mreg-hero{margin:18px 0 0;aspect-ratio:16/10;overflow:hidden}
-.mreg-hero img{width:100%;height:100%;object-fit:cover}
-.mp{border-top:1px solid var(--line);padding:22px 0}
-.mp:first-of-type{border-top:0}
-.mp-fig{aspect-ratio:16/10;overflow:hidden;background:var(--stone)}
-.mp-fig img{width:100%;height:100%;object-fit:cover}
-.mp-ship{font-size:10px;letter-spacing:.18em;color:var(--ac);font-weight:700;margin-top:14px}
-.mp-title{font-size:19px;font-weight:800;letter-spacing:-.035em;line-height:1.34;margin-top:6px}
-.mp-meta{font-size:12.5px;color:var(--muted);margin-top:6px}
-.mp-buy{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
-.mp-prices{display:grid;gap:2px}
-.mprice{display:flex;align-items:baseline;gap:6px;font-size:22px;font-weight:700;letter-spacing:-.03em}
-.mprice span{font-size:11.5px;color:var(--muted);font-weight:600}
-.mprice em{font-style:normal;font-size:11.5px;color:var(--muted)}
-.mp-buy .m-btn{padding:12px 16px;font-size:13px}
-.m-tlink{display:inline-block;margin-top:10px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line)}
-.mp-more{margin-top:10px;border-top:1px solid var(--line)}
-.mp-more summary{list-style:none;font-size:12px;color:var(--muted);padding:11px 0;cursor:pointer;display:flex;justify-content:space-between}
-.mp-more summary::-webkit-details-marker{display:none}
-.mp-more summary::after{content:"+";font-size:15px;color:var(--ink)}
-.mp-more[open] summary::after{content:"−"}
-.mp-route{font-size:12px;line-height:1.75;color:var(--ink2,#2C2B27);padding-bottom:10px}
-.mp-route span{display:block;font-size:9.5px;letter-spacing:.16em;color:var(--muted);margin-bottom:2px}
-.mp-points{display:grid;gap:7px;padding-bottom:10px}
-.mp-points b{display:block;font-size:12.5px;font-weight:700}
-.mp-points span{font-size:11.5px;color:var(--muted)}
-.mp-specs{display:grid;gap:6px;padding:10px 0;border-top:1px solid var(--line)}
-.mp-specs div{display:flex;justify-content:space-between;font-size:12px}
-.mp-specs dt{color:var(--muted)}
-.mp-specs dd{font-weight:700}
-.mp-foot{font-size:11px;color:var(--muted);padding-top:8px;display:flex;gap:10px;flex-wrap:wrap}
-.mclose{background:var(--ink);color:#F2EEE6;padding:44px 0 30px}
-.mclose .mh2{color:#F7F4ED;font-size:24px}
-.mclose p{color:rgba(242,238,230,.7);font-size:13.5px;margin-top:12px;line-height:1.8}
-.mclose .m-btn{background:var(--terra);color:#fff;margin-top:18px}
-.mnotice{margin-top:28px;padding-top:16px;border-top:1px solid rgba(242,238,230,.18);display:grid;gap:6px;
-  font-size:10.5px;line-height:1.7;color:rgba(242,238,230,.5)}
-.mcopy{margin-top:16px;font-size:9.5px;letter-spacing:.2em;color:rgba(242,238,230,.32)}
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:1px;
-  background:var(--line);border-top:1px solid var(--line)}
-.mbar a{display:flex;align-items:center;justify-content:center;height:56px;font-size:14px;font-weight:700;
-  background:var(--paper)}
-.mbar a.primary{background:var(--ink);color:var(--paper)}
+h1,h2,h3,h4,p,ul,figure{margin:0}
+ul{list-style:none;padding:0}
+em,i{font-style:normal}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+:root{--ink:#0C1524;--navy:#0B1F3A;--navy2:#061325;--gold:#CFA867;--cyan:#63D3E8;--sub:#4A5A70;--line:#E4E9F1;--soft:#F4F7FB}
+body{font-size:16.0px}
+.wrap{width:100%;padding:0 18px;margin:0 auto;max-width:520px}
+.top{position:absolute;top:0;left:0;right:0;z-index:40;padding:14px 0}
+.topin{width:100%;padding:0 18px;margin:0 auto;max-width:520px;display:flex;align-items:center;justify-content:space-between}
+.brand img{height:21px;width:auto;filter:drop-shadow(0 2px 8px rgba(0,0,0,.4))}
+.ver{font-size:13.0px;font-weight:800;color:#fff;border:1px solid rgba(255,255,255,.5);padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.1)}
+.hero{position:relative;height:min(720px,max(560px,86vh));background:var(--navy2);overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease;transform:scale(1.04)}
+.hero-bg img.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;
+ background:linear-gradient(180deg,rgba(6,19,37,.82),rgba(6,19,37,.56) 34%,rgba(6,19,37,.52) 60%,rgba(6,19,37,.78) 80%,rgba(6,19,37,.96))}
+.hero-in{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ text-align:center;color:#fff;padding:88px 22px 132px}
+.eyebrow{font-size:13.5px;font-weight:800;letter-spacing:.16em;color:var(--cyan)}
+.kicker{font-size:16.0px;font-weight:800;margin-top:12px;color:rgba(255,255,255,.95)}
+.hero h1{font-size:clamp(42px,13vw,60px);font-weight:900;letter-spacing:-.055em;line-height:1.06;margin-top:8px;text-shadow:0 8px 30px rgba(0,0,0,.5)}
+.hero h1::after{content:"";display:block;width:44px;height:2px;background:var(--gold);margin:18px auto 0}
+.hero-in .eyebrow,.hero-in .kicker,.hero-in .hlead{text-shadow:0 2px 14px rgba(0,0,0,.66),0 1px 3px rgba(0,0,0,.5)}
+.hlead{margin-top:18px;font-size:15.5px;line-height:1.8;color:rgba(255,255,255,.9)}
+.hpills{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.hpills span{font-size:13.0px;font-weight:800;color:#EAF3FF;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);padding:7px 12px;border-radius:999px}
+.hbtns{display:flex;flex-direction:column;gap:10px;width:100%;max-width:320px;margin-top:22px}
+.hero-thumbs{position:absolute;left:0;right:0;bottom:18px;display:flex;gap:8px;justify-content:center;padding:0 14px}
+.hero-thumbs button{background:none;border:0;padding:0;cursor:pointer;text-align:center;color:rgba(255,255,255,.6);font:inherit}
+.hero-thumbs .th{display:block;width:52px;height:34px;border-radius:3px;overflow:hidden;border:2px solid transparent;opacity:.66}
+.hero-thumbs .th img{width:100%;height:100%;object-fit:cover}
+.hero-thumbs b{display:block;font-size:13.0px;font-weight:700;margin-top:5px}
+.hero-thumbs button.on{color:#fff}
+.hero-thumbs button.on .th{border-color:var(--gold);opacity:1}
+.tabs{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.98);border-bottom:1px solid var(--line);
+ box-shadow:0 8px 24px -20px rgba(10,25,48,.6)}
+.tabwrap{display:flex;gap:6px;overflow-x:auto;padding:11px 16px;scrollbar-width:none}
+.tabwrap::-webkit-scrollbar{display:none}
+.tabs a{flex:0 0 auto;font-size:14.5px;font-weight:800;color:#61708A;padding:9px 14px;border-radius:999px;white-space:nowrap;background:var(--soft)}
+.tabs a.on{color:#fff;background:var(--navy)}
+.sec{padding:46px 0}
+.sec-head{text-align:center}
+.eyebrow2{font-size:13.0px;font-weight:900;letter-spacing:.1em;color:#8C6B33}
+.h2{font-size:26.0px;font-weight:900;letter-spacing:-.045em;line-height:1.34;margin-top:10px}
+.sub{font-size:15.5px;color:var(--sub);margin-top:12px;line-height:1.75}
+.rule{width:38px;height:2px;background:var(--gold);margin:18px auto 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;font-size:15.5px;font-weight:800;
+ padding:15px 20px;border-radius:2px;transition:.2s;border:1px solid transparent;width:100%}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.gold{background:var(--gold);color:#12233C}
+.btn.ghost{border-color:rgba(255,255,255,.52);color:#fff}
+.btn.line{border-color:#C9D3E2;color:var(--navy);width:auto}
+.band{position:relative;color:#fff;overflow:hidden;background:var(--navy2)}
+.band-img{position:absolute;inset:0}
+.band-img img{width:100%;height:100%;object-fit:cover}
+.band-solid{background:radial-gradient(120% 140% at 18% 0%,#123A5E 0%,#0B1F3A 46%,#061325 100%)}
+.band#charter .band-in{padding:104px 24px}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,19,37,.8),rgba(6,19,37,.6) 55%,rgba(11,31,58,.92))}
+.band-in{position:relative;z-index:2;text-align:center;padding:56px 20px}
+.band-in .eyebrow2{color:var(--gold)}
+.band-in h2{font-size:27.0px;font-weight:900;letter-spacing:-.045em;line-height:1.36;margin-top:10px}
+.band-in .sub{color:rgba(255,255,255,.85);font-size:15.0px}
+.band-in .rule{background:var(--gold)}
+.band-in .hpills{margin-top:18px}
+.story p{font-size:15.5px;line-height:1.9;color:#3D4A5C;margin-top:14px}
+.story p:first-child{margin-top:0}
+.shipbox{margin-top:26px;border:1px solid var(--line);background:var(--soft);padding:22px 20px}
+.shipbox h3{font-size:18.0px;font-weight:900;letter-spacing:-.03em}
+.shipbox .sd{font-size:14.5px;color:var(--sub);margin-top:6px;line-height:1.7}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px;border-top:1px solid #DCE4F0;padding-top:16px}
+.specs div{display:flex;align-items:baseline;justify-content:space-between;gap:8px;border-bottom:1px solid #E1E8F2;padding-bottom:8px}
+.specs span{font-size:13.5px;color:#66748A;font-weight:600}
+.specs b{font-size:16.0px;font-weight:900;color:var(--navy);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.why{margin-top:26px;display:grid;gap:10px}
+.why li{border:1px solid var(--line);padding:18px 18px 20px;position:relative}
+.why .no{font-size:13.0px;font-weight:900;letter-spacing:.14em;color:var(--gold)}
+.why b{display:block;font-size:17.0px;font-weight:900;letter-spacing:-.03em;margin-top:6px}
+.why p{font-size:14.5px;color:var(--sub);margin-top:4px;line-height:1.65}
+.tl{margin-top:26px;border-top:2px solid var(--navy)}
+.tl li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:15px 2px;border-bottom:1px solid var(--line)}
+.tl .d{grid-column:1;font-size:13.5px;font-weight:900;color:#8C6B33}
+.tl .p{grid-column:1;font-size:16.5px;font-weight:900;letter-spacing:-.03em}
+.tl .p em{display:inline-block;font-size:13.0px;font-weight:800;color:#0E7C90;background:#E6F7FA;padding:2px 7px;margin-left:6px;border-radius:3px;vertical-align:2px}
+.tl .p em.sea{color:#8C6B33;background:#FBF3E4}
+.tl .t{grid-column:2;grid-row:1/3;align-self:center;text-align:right;font-size:13.5px;color:var(--sub);max-width:44%}
+.cabins{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}
+.cabins li{border:1px solid var(--line);padding:18px 14px;text-align:center}
+.cabins li.hi{background:var(--navy);border-color:var(--navy);color:#fff}
+.cabins b{display:block;font-size:15.0px;font-weight:900;letter-spacing:-.03em}
+.cabins span{display:block;font-size:13.0px;color:var(--sub);margin-top:5px;line-height:1.55}
+.cabins .pr{display:block;margin-top:10px;font-size:19.0px;font-weight:900;letter-spacing:-.045em;color:var(--navy);font-variant-numeric:tabular-nums}
+.cabins .pr em{font-size:13.0px;font-weight:700}
+.cabins li.hi span{color:rgba(255,255,255,.72)}
+.cabins li.hi .pr{color:var(--gold)}
+.two{display:grid;gap:12px;margin-top:18px}
+.panel{border:1px solid var(--line);padding:22px 18px}
+.panel.dark{background:var(--navy);border-color:var(--navy);color:#fff}
+.panel h3{font-size:18.0px;font-weight:900;letter-spacing:-.035em}
+.panel h3 small{display:block;font-size:13.0px;font-weight:800;color:var(--gold);margin-bottom:6px}
+.panel ul{margin-top:12px}
+.panel li{font-size:14.5px;line-height:1.65;padding:10px 0 10px 16px;border-top:1px solid var(--line);position:relative;color:#3D4A5C}
+.panel li:first-child{border-top:0;padding-top:0}
+.panel li::before{content:"";position:absolute;left:0;top:18px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.panel li:first-child::before{top:8px}
+.panel li b{display:block;font-size:15.0px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.panel.dark li{border-top-color:rgba(255,255,255,.16);color:rgba(255,255,255,.8)}
+.panel.dark li b{color:#fff}
+.glabel{display:flex;align-items:center;gap:10px;margin:26px 0 12px}
+.glabel b{font-size:14.0px;font-weight:900;color:var(--navy)}
+.glabel i{flex:1;height:1px;background:var(--line)}
+.pcard{border:1px solid var(--line);background:#fff;margin-bottom:14px;overflow:hidden}
+.pcard figure{position:relative;overflow:hidden;background:#EEF2F7;aspect-ratio:16/10}
+.pcard figure img{width:100%;height:100%;object-fit:cover}
+.pcard .days{position:absolute;left:10px;top:10px;background:rgba(6,19,37,.82);color:#fff;font-size:13.0px;font-weight:800;padding:5px 9px;border-radius:3px}
+.pbody{padding:18px 16px 16px}
+.chips{display:flex;gap:5px;flex-wrap:wrap}
+.chip{font-size:13.0px;font-weight:800;color:#33506F;background:#EAF1F9;padding:4px 9px;border-radius:3px}
+.chip.gold{color:#7A5A22;background:#FBF1DE}
+.ship{font-size:13.0px;font-weight:700;color:#7A889D;margin-top:9px}
+.pbody h3{font-size:20.0px;font-weight:900;letter-spacing:-.04em;line-height:1.35;margin-top:4px}
+.meta{font-size:14.5px;color:var(--sub);margin-top:6px}
+.meta i{color:#B9C4D4;margin:0 6px}
+.route{font-size:13.8px;color:#5C6B80;line-height:1.65;margin-top:12px;padding:10px 12px;background:var(--soft);border-left:2px solid var(--gold)}
+.route b{display:block;font-size:13.0px;font-weight:900;color:#8C6B33;margin-bottom:3px}
+.pts{margin-top:12px;display:grid;gap:6px}
+.pts li{font-size:14.2px;line-height:1.6;padding-left:15px;position:relative;color:#3D4A5C}
+.pts li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border:1.5px solid var(--gold);border-radius:50%}
+.pts b{font-weight:800;color:var(--ink)}
+.pts span{display:block;font-size:13.2px;color:#6B7A8E}
+.buy{margin-top:14px;border-top:1px dashed #D8E0EC;padding-top:14px}
+.price{font-size:14.0px;font-weight:900;color:var(--navy);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.price span{display:block;font-size:13.0px;font-weight:700;color:#7A889D;margin-bottom:1px}
+.price b{font-size:26.0px;font-weight:900}
+.price em{font-size:14.0px;font-weight:800}
+.price.sub b{font-size:19.0px}
+.price+.price{margin-top:6px}
+.btns2{display:flex;gap:8px;margin-top:12px}
+.btns2 .btn{flex:1}
+.btn.sm{padding:13px 14px;font-size:14.5px}
+.pfoot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13.0px;color:#8492A6;margin-top:10px}
+.notice{background:var(--soft);padding:34px 0 40px;border-top:1px solid var(--line)}
+.notice h4{font-size:15.0px;font-weight:900}
+.notice ul{margin-top:10px}
+.notice li{font-size:13.2px;line-height:1.75;color:#5C6B80;padding-left:10px;position:relative}
+.notice li::before{content:"·";position:absolute;left:1px}
+.foot{background:var(--navy2);color:#fff;padding:34px 0 30px}
+.foot img{height:20px;width:auto}
+.foot .ft{font-size:13.5px;color:rgba(255,255,255,.66);margin-top:10px;line-height:1.7}
+.foot .fl{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.foot .fl a{font-size:13.5px;font-weight:800;border:1px solid rgba(255,255,255,.32);padding:10px 14px;border-radius:999px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
-<header class="mnav">
-  <div class="mnav-in">
-    <a class="mbrand" href="#mtop">MODETOUR<i>CRUISE 2027</i></a>
-    <div class="mnav-r"><a class="pc" href="index.html">PC 버전</a><a class="tel" href="tel:1544-5252">1544-5252</a></div>
+
+<header class="top">
+  <div class="topin">
+    <a class="brand" href="../index.html" aria-label="모두투어"><img src="../assets/logo-white.png" alt="모두투어"></a>
+    <a class="ver" href="index.html">PC 버전</a>
   </div>
 </header>
-
-<main id="mtop">
-  <section class="mhero">
-    <div class="mw">
-      <p class="meye">MODETOUR CRUISE 2027<span>한중일 크루즈</span></p>
-      <h1>바다가 여행의<br><em>목적지</em>가 되는 순간</h1>
-      <p class="mlead"><b>모두투어 전세 크루즈 ‘모두의 크루즈’</b> 5박 6일부터 지중해·알래스카·타히티·아시아까지.
-        2027년 열한 개의 항해를 담았습니다.</p>
-      <div class="mcta">
-        <a class="m-btn" href="#m-charter">모두의 크루즈 5박 6일</a>
-        <a class="m-btn ghost" href="tel:1544-5252">1544-5252 상담</a>
-      </div>
-      <div class="mstage"><figure class="mfr on"><img src="../assets/changjiang.jpg" alt="장강삼협 협곡을 지나는 크루즈" loading=eager></figure><figure class="mfr"><img src="../assets/med.jpg" alt="지중해를 항해하는 코스타 크루즈" loading=eager></figure><figure class="mfr"><img src="../assets/alaska.jpg" alt="빙하를 향해 항해하는 크루즈" loading=lazy></figure><figure class="mfr"><img src="../assets/tahiti.jpg" alt="보라보라 해역의 폴 고갱호" loading=lazy></figure><figure class="mfr"><img src="../assets/disney.jpg" alt="디즈니 어드벤처호" loading=lazy></figure></div>
-      <div class="mspots"><button class="mspot on" data-i="0">충칭·장강삼협</button><button class="mspot" data-i="1">지중해</button><button class="mspot" data-i="2">알래스카</button><button class="mspot" data-i="3">타히티</button><button class="mspot" data-i="4">싱가포르</button></div>
+<section class="hero" aria-label="모두의 크루즈">
+  <div class="hero-bg"><img src="../assets/hd/sunset.jpg" alt="노을 진 아도라 메디테라니아호의 선상 데크" class="on"><img src="../assets/hd/alaska.jpg" alt="빙하를 배경으로 항해하는 크루즈" class=""><img src="../assets/hd/tahiti.jpg" alt="터키석 빛 라군에 정박한 크루즈" class=""><img src="../assets/hd/genting.jpg" alt="노을 진 바다를 항해하는 겐팅드림호" class=""><img src="../assets/hd/med.jpg" alt="푸른 지중해를 항해하는 크루즈" class=""></div>
+  <div class="hero-in">
+    <p class="eyebrow">한중일 크루즈</p>
+    <p class="kicker">모두투어 전세 크루즈</p>
+    <h1>모두의 크루즈</h1>
+    <p class="hlead">배 한 척을 통째로 빌려 떠나는 5박 6일<br>2027년 5월과 10월 · 아도라 메디테라니아호</p>
+    <div class="hpills"><span>5월 17일 · 10월 8일 출발</span><span>부산 출발 · 5박 6일</span></div>
+    <div class="hbtns"><a class="btn gold" href="#charter">모두의 크루즈 보기<i>→</i></a><a class="btn ghost" href="#itinerary">항해 일정 보기<i>→</i></a></div>
+  </div>
+  <div class="hero-thumbs" role="group" aria-label="히어로 사진 선택"><button type="button" class="on" aria-label="노을 진 선상 사진"><span class="th"><img src="../assets/hd/sunset.jpg" alt=""></span><b>노을 진 선상</b></button><button type="button" class="" aria-label="알래스카 사진"><span class="th"><img src="../assets/hd/alaska.jpg" alt=""></span><b>알래스카</b></button><button type="button" class="" aria-label="타히티 사진"><span class="th"><img src="../assets/hd/tahiti.jpg" alt=""></span><b>타히티</b></button><button type="button" class="" aria-label="겐팅드림호 사진"><span class="th"><img src="../assets/hd/genting.jpg" alt=""></span><b>겐팅드림호</b></button><button type="button" class="" aria-label="지중해 사진"><span class="th"><img src="../assets/hd/med.jpg" alt=""></span><b>지중해</b></button></div>
+</section>
+<nav class="tabs" aria-label="기획전 카테고리"><div class="tabwrap"><a href="#charter" class='on'>모두의 크루즈</a><a href="#europe">유럽 크루즈</a><a href="#americas">미주 크루즈</a><a href="#asia">동남아 크루즈</a><a href="#china">중국 크루즈</a></div></nav>
+<main>
+<section id="charter">
+  <div class="band">
+    <div class="band-img"><img src="../assets/hd/sunset.jpg" alt="노을 진 아도라 메디테라니아호의 선상 데크" loading="lazy"></div>
+    <div class="band-in">
+      <p class="eyebrow2">모두투어 전세 크루즈</p>
+      <h2>내 인생의 가장 빛나는 무대는,<br>바다 위에 있습니다</h2>
+      <p class="sub">한중일 크루즈 · 부산 출발 · 나가사키 &amp; 상해</p>
+      <div class="hpills"><span>1차 2027년 5월 17일</span><span>2차 2027년 10월 8일</span></div>
+      <div class="hbtns" style="max-width:none;margin-top:20px"><a class="btn gold" href="#itinerary">항해 일정 보기<i>→</i></a></div>
     </div>
-    <nav class="mindex"><a href="#m-charter"><span>01</span><b>모두의 크루즈</b><em>한·중·일 5박 6일</em></a><a href="#m-europe"><span>02</span><b>유럽</b><em>지중해 · 북유럽 피오르드</em></a><a href="#m-americas"><span>03</span><b>미주</b><em>알래스카 · 미서부</em></a><a href="#m-polynesia"><span>04</span><b>폴리네시아</b><em>하와이 · 타히티</em></a><a href="#m-asia"><span>05</span><b>아시아</b><em>싱가포르 · 말레이카 · 장강삼협</em></a></nav>
-  </section>
-
-  <section class="msec white" id="m-charter">
-    <div class="mw">
-      <p class="mkick">01 CHARTER · 모두투어 전세 크루즈</p>
-      <h2 class="mh2">내 인생의 가장 빛나는 무대는, 바다 위에 있습니다</h2>
-      <div class="mdates"><div><span>1차</span><b>2027. 5. 17 (월)</b></div><div><span>2차</span><b>2027. 10. 8 (금)</b></div></div>
-      <div class="mmeta"><span>여행 기간<b>5박 6일</b></span><span>승·하선<b>부산 출·도착</b></span><span>기항지<b>나가사키 · 상해</b></span></div>
-      <div class="mstory"><p>2027년 5월과 10월, 모두투어는 배 한 척을 통째로 빌려 부산에서 띄웁니다. 유럽의 항로를 오가던 8만 5천 톤급 아도라 메디테라니아호에 우리 손님만 오르는 5박 6일, 이름하여 ‘모두의 크루즈’입니다.</p><p>아침에는 나가사키의 항구가, 다음 날에는 상해의 와이탄이 객실 창 앞으로 다가옵니다. 배에서 내리는 순간부터 다시 오르는 순간까지 한국인 인솔자와 한국인 승무원이 함께하고, 매일 아침 한국어로 된 선상 신문이 객실 문 앞에 놓입니다.</p><p>유럽풍 그랜드 아트리움과 대형 극장, 열두 개의 층에 이어지는 레스토랑과 라운지. 저녁마다 이어지는 선상 라이브 공연과 테마파티는 배를 통째로 빌렸기에 가능한 장면입니다. 낯선 언어 대신 익숙한 안내로, 처음 타는 크루즈도 여행의 리듬 그대로 즐길 수 있습니다.</p></div>
-      <figure class="mpano"><img src="../assets/sunset.jpg" alt="노을 진 바다 위 선상 데크" loading="lazy"></figure>
-      <p class="mcap">선상에서 맞는 저녁 — 5월과 10월의 항해</p>
+  </div>
+  <div class="sec"><div class="wrap">
+    <header class="sec-head rv"><p class="eyebrow2">배 한 척을 통째로</p><h2 class="h2">2027년, 바다가<br>우리 것이 됩니다</h2><div class="rule"></div></header>
+    <div class="story rv" style="margin-top:22px"><p>2027년 5월과 10월, 모두투어는 배 한 척을 통째로 빌려 부산에서 띄웁니다. 유럽의 항로를 오가던 8만 5천 톤급 아도라 메디테라니아호에 우리 손님만 오르는 5박 6일, 이름하여 ‘모두의 크루즈’입니다.</p><p>아침에는 나가사키의 항구가, 다음 날에는 상해의 와이탄이 객실 창 앞으로 다가옵니다. 배에서 내리는 순간부터 다시 오르는 순간까지 한국인 인솔자와 한국인 승무원이 함께하고, 매일 아침 한국어로 된 선상 신문이 객실 문 앞에 놓입니다.</p><p>유럽풍 그랜드 아트리움과 대형 극장, 열두 개의 층에 이어지는 레스토랑과 라운지. 저녁마다 이어지는 선상 라이브 공연과 테마파티는 배를 통째로 빌렸기에 가능한 장면입니다. 낯선 언어 대신 익숙한 안내로, 처음 타는 크루즈도 여행의 리듬 그대로 즐길 수 있습니다.</p></div>
+    <div class="shipbox rv"><h3>아도라 메디테라니아호</h3><p class="sd">유럽풍 그랜드 아트리움과 대형 극장, 다채로운 레스토랑을 갖춘 프리미엄 선박. 언어 걱정 없이, 모두투어 전용 케어 서비스가 함께합니다.</p><div class="specs"><div><span>총 톤수</span><b>85,619톤</b></div><div><span>승선 정원</span><b>2,680명</b></div><div><span>객실 수</span><b>1,057실</b></div><div><span>길이</span><b>293m</b></div><div><span>총 층수</span><b>12층</b></div></div></div>
+  </div></div>
+  <div class="sec" style="padding-top:0"><div class="wrap">
+    <header class="sec-head rv"><p class="eyebrow2">같은 배라도, 전세선은 다릅니다</p><h2 class="h2">여섯 가지 이유로 확인하는 전세 크루즈의 특별함</h2><div class="rule"></div></header>
+    <ul class="why rv"><li><span class="no">01</span><b>부산 출도착</b><p>비행기 없이, 이동의 편리함</p></li><li><span class="no">02</span><b>37년의 여행 노하우</b><p>신뢰로 선택받아온 여행 전문 브랜드</p></li><li><span class="no">03</span><b>5월 · 10월 베스트 시즌</b><p>여행에 가장 좋은 계절만 골라</p></li><li><span class="no">04</span><b>대형 크루즈 선박</b><p>안전하고 편안한 시설</p></li><li><span class="no">05</span><b>편안한 기항지 투어</b><p>한국인 전문 인솔자 동행</p></li><li><span class="no">06</span><b>선상 위 페스티벌</b><p>선상 라이브 공연 · 테마파티</p></li></ul>
+  </div></div>
+  <div class="sec" id="itinerary" style="padding-top:0;scroll-margin-top:58px"><div class="wrap">
+    <header class="sec-head rv"><p class="eyebrow2">5박 6일 항해 일정</p><h2 class="h2">부산에서 나가사키,<br>상해를 지나 다시 부산으로</h2>
+    <p class="sub">1차 출발(5월 17일) 기준이며, 2차는 날짜만 달라집니다.</p><div class="rule"></div></header>
+    <ul class="tl rv"><li><span class="d">5.17 월</span><span class="p">부산<em class="port">기항</em></span><span class="t">설렘 가득한 승선, 항해의 시작</span></li><li><span class="d">5.18 화</span><span class="p">나가사키<em class="port">기항</em></span><span class="t">항구 도시의 이국적 정취</span></li><li><span class="d">5.19 수</span><span class="p">전일 해상<em class="sea">해상</em></span><span class="t">바다 위에서 보내는 온전한 하루</span></li><li><span class="d">5.20 목</span><span class="p">상해<em class="port">기항</em></span><span class="t">동양의 파리, 화려한 와이탄</span></li><li><span class="d">5.21 금</span><span class="p">전일 해상<em class="sea">해상</em></span><span class="t">선상 프로그램과 함께</span></li><li><span class="d">5.22 토</span><span class="p">부산<em class="port">기항</em></span><span class="t">6일의 항해를 마치며 하선</span></li></ul>
+  </div></div>
+  <div class="sec" style="padding-top:0"><div class="wrap">
+    <header class="sec-head rv"><p class="eyebrow2">객실 타입별 정가</p><h2 class="h2">방이 달라지면, 여행의 깊이도 달라집니다</h2>
+    <p class="sub">1인 기준 정가이며, 객실 등급과 잔여 좌석에 따라 달라질 수 있습니다.</p><div class="rule"></div></header>
+    <ul class="cabins rv"><li class=""><b>인사이드</b><span>아늑하고 합리적인 선택</span><span class="pr">1,790,000<em>원~</em></span></li><li class=""><b>오션뷰</b><span>창 너머 펼쳐지는 바다</span><span class="pr">2,190,000<em>원~</em></span></li><li class=""><b>발코니</b><span>나만의 테라스와 바다</span><span class="pr">2,390,000<em>원~</em></span></li><li class="hi"><b>하이클래스 스위트</b><span>스위트 전용 7가지 혜택</span><span class="pr">4,290,000<em>원~</em></span></li></ul>
+    <div class="two rv">
+      <div class="panel dark"><h3><small>하이클래스 스위트로 더 깊은 6일</small>스위트 전용 7가지 혜택</h3><ul><li><b>객실 버틀러 서비스</b>전담 버틀러의 세심한 케어</li><li><b>무제한 주류 · 인터넷 5GB</b>바다 위에서도 자유롭게</li><li><b>우선 승·하선 · VIP 라운지</b>기다림 없이, 여유롭게</li><li><b>선상 팁 · 일본 국제관광세 포함</b>추가 비용 없는 올인클루시브</li><li><b>웰컴 패키지 · 식음료</b>승선 순간부터 특별한 환영</li><li><b>사우나 무제한 · 공연장 VIP석</b>휴식도 무대도 가장 좋은 자리</li><li><b>프리미엄 단독 기항지 관광</b>스위트 고객만의 특별 코스</li></ul></div>
+      <div class="panel"><h3><small>모두투어 고객 전용</small>모두투어 고객 전용 케어 서비스</h3><ul><li><b>전문 인솔자 동행</b>승선부터 하선까지 든든하게</li><li><b>한국인 승무원 상주</b>주요 데스크에서 한국어로</li><li><b>한국어 선상 신문</b>매일 신문과 안내문 제공</li></ul></div>
     </div>
-  </section>
+  </div></div>
+</section>
 
-  <section class="mship">
-    <div class="mw">
-      <p class="mkick">THE SHIP</p>
-      <h3 class="mship-name">아도라 메디테라니아호</h3>
-      <figure class="mship-fig"><img src="../assets/aida.jpg" alt="부산을 향해 항해하는 아도라 메디테라니아호" loading="lazy"></figure>
-      <p class="mship-desc">유럽풍 그랜드 아트리움과 대형 극장, 다채로운 레스토랑을 갖춘 프리미엄 선박. 언어 걱정 없이, 모두투어 전용 케어 서비스가 함께합니다.</p>
-      <div class="mspecs"><div><span>총 톤수</span><b>85,619톤</b></div><div><span>승선 정원</span><b>2,680명</b></div><div><span>객실 수</span><b>1,057실</b></div><div><span>길이</span><b>293M</b></div><div><span>총 층수</span><b>12층</b></div></div>
+<section id="europe" style="scroll-margin-top:58px">
+  <div class="band">
+    <div class="band-img"><img src="../assets/hd/med.jpg" alt="지중해를 항해하는 코스타 크루즈" loading="lazy"></div>
+    <div class="band-in">
+      <p class="eyebrow2">유럽 크루즈</p>
+      <h2>품격으로 완성하는 대륙의 바다</h2>
+      <p class="sub">지중해의 햇살, 북유럽의 피오르드. 배 위에서 시작되는 유럽 여행</p>
+      <div class="rule"></div>
     </div>
-  </section>
-
-  <section class="msec white">
-    <div class="mw">
-      <p class="mkick">ITINERARY</p>
-      <h2 class="mh2">부산에서 상해까지, 6일의 항해</h2>
-      <ul class="mitin"><li class="mit"><span class="mit-d">5.17 월</span><div><b>부산</b><span>설렘 가득한 승선, 항해의 시작</span></div></li><li class="mit"><span class="mit-d">5.18 화</span><div><b>나가사키</b><span>항구 도시의 이국적 정취</span></div></li><li class="mit sea"><span class="mit-d">5.19 수</span><div><b>전일 해상</b><span>바다 위에서 보내는 온전한 하루</span></div></li><li class="mit"><span class="mit-d">5.20 목</span><div><b>상해</b><span>동양의 파리, 화려한 와이탄</span></div></li><li class="mit sea"><span class="mit-d">5.21 금</span><div><b>전일 해상</b><span>선상 프로그램과 함께</span></div></li><li class="mit"><span class="mit-d">5.22 토</span><div><b>부산</b><span>6일의 항해를 마치며 하선</span></div></li></ul>
-      <div style="margin-top:32px">
-        <p class="mkick">WHY CHARTER</p>
-        <h2 class="mh2">여섯 가지 이유로 확인하는 전세 크루즈의 특별함</h2>
-        <ul class="mrz"><li><span>01</span><div><b>부산 출도착</b><p>비행기 없이, 이동의 편리함</p></div></li><li><span>02</span><div><b>37년의 여행 노하우</b><p>신뢰로 선택받아온 여행 전문 브랜드</p></div></li><li><span>03</span><div><b>5월 · 10월 베스트 시즌</b><p>여행에 가장 좋은 계절만 골라</p></div></li><li><span>04</span><div><b>대형 크루즈 선박</b><p>안전하고 편안한 시설</p></div></li><li><span>05</span><div><b>편안한 기항지 투어</b><p>한국인 전문 인솔자 동행</p></div></li><li><span>06</span><div><b>선상 위 페스티벌</b><p>선상 라이브 공연 &amp; 테마파티</p></div></li></ul>
-      </div>
+  </div>
+  <div class="sec">
+    <div class="wrap">
+      
+      <article class="pcard rv">
+        <figure><img src="../assets/med.jpg" alt="코스타 토스카나호" loading="lazy"><span class="days">9박 11일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">유럽</span><span class="chip gold">하이클래스</span></div>
+          <p class="ship">코스타 크루즈 · 대한항공</p>
+          <h3>서부지중해 코스타 크루즈</h3>
+          <p class="meta">이탈리아 · 남프랑스 · 스페인 · 시칠리아<i>·</i>9박 11일</p>
+          <p class="route"><b>항해 여정</b>사보나 → 마르세유 → 바르셀로나 → 팔마 데 마요르카 → 해상 → 팔레르모 → 치비타베키아(로마) → 사보나</p>
+          <ul class="pts"><li><b>오션뷰 발코니 업그레이드</b><span>테라스에서 맞는 지중해의 아침</span></li><li><b>기항지 관광 전 일정 포함</b><span>항구마다의 명소를 빠짐없이</span></li><li><b>현지 경비 · 선내 팁 포함</b><span>가이드·기사 경비까지 걱정 없이</span></li><li><b>크루즈 전문 인솔자 동행</b><span>선상부터 기항지까지 한결같이</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>6,990,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>26. 11 ~ 27. 10 · 특정일 목 출발</span><span>상품코드 FEQP11OZC</span></p>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <figure><img src="../assets/nordic.jpg" alt="MSC 유리비아호" loading="lazy"><span class="days">8박 10일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">유럽</span><span class="chip gold">하이클래스</span></div>
+          <p class="ship">MSC 유리비아호</p>
+          <h3>북유럽 피오르드 MSC 크루즈</h3>
+          <p class="meta">덴마크 · 노르웨이 · 독일<i>·</i>8박 10일</p>
+          <p class="route"><b>항해 여정</b>코펜하겐 → 해상 → 헬레쉴트 → 게이랑에르 → 올레순 → 플롬 → 해상 → 킬 → 코펜하겐</p>
+          <ul class="pts"><li><b>오션뷰 발코니 업그레이드</b><span>테라스에서 맞는 북해의 아침</span></li><li><b>기항지 관광 전 일정 포함</b><span>게이랑에르·플롬까지 빠짐없이</span></li><li><b>현지 경비 · 선내 팁 포함</b><span>가이드·기사 경비까지 걱정 없이</span></li><li><b>크루즈 전문 인솔자 동행</b><span>선상부터 기항지까지 한결같이</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>7,990,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>27. 6 ~ 9 · 특정일 토 출발</span><span>상품코드 FNQP21SKS</span></p>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <figure><img src="../assets/meddeck.jpg" alt="지중해를 향한 선상 선데크" loading="lazy"><span class="days">11일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">유럽</span><span class="chip gold">추천 상품</span></div>
+          <p class="ship">로얄캐리비안 · 대한항공</p>
+          <h3>동부지중해 로얄캐리비안 크루즈</h3>
+          <p class="meta">이탈리아 · 그리스 · 튀르키예<i>·</i>11일</p>
+          <p class="route"><b>항해 여정</b>로마(치비타베키아) 승선 → 산토리니 · 미코노스 · 지중해</p>
+          <ul class="pts"><li><b>오션뷰 발코니 업그레이드</b><span>에게해를 품은 프라이빗 베란다</span></li><li><b>대한항공 로마 직항</b><span>이동은 짧게, 여행은 길게</span></li><li><b>산토리니 · 미코노스 기항</b><span>에게해의 두 섬을 한 번에</span></li><li><b>인솔자 동행 · 벤츠 의전</b><span>도착부터 귀국까지 세심하게</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>8,190,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>출발일 상담</span></p>
+        </div>
+      </article>
     </div>
-  </section>
-
-  <section class="msec stone" id="m-cabins">
-    <div class="mw">
-      <p class="mkick">CABIN</p>
-      <h2 class="mh2">방이 달라지면, 여행의 깊이도 달라집니다</h2>
-      <p class="msub" style="font-size:12.5px">객실별 판매 요금 · 1인 기준 정가</p>
-      <ul class="mcabs"><li><div><b>인사이드</b><span>아늑하고 합리적인 선택</span></div><p>1,790,000<em>원~</em></p></li><li><div><b>오션뷰</b><span>창 너머 펼쳐지는 바다</span></div><p>2,190,000<em>원~</em></p></li><li><div><b>발코니</b><span>나만의 테라스와 바다</span></div><p>2,390,000<em>원~</em></p></li><li><div><b>하이클래스 스위트</b><span>스위트 전용 7가지 혜택</span></div><p>4,290,000<em>원~</em></p></li></ul>
-      <p class="mkick" style="margin-top:28px">하이클래스 스위트로 더 깊은 6일</p>
-      <ul class="msuite"><li><b>객실 버틀러 서비스</b><span>전담 버틀러의 세심한 케어</span></li><li><b>무제한 주류 · 인터넷 5GB</b><span>바다 위에서도 자유롭게</span></li><li><b>우선 승·하선 · VIP 라운지</b><span>기다림 없이, 여유롭게</span></li><li><b>선상 팁 · 일본 국제관광세 포함</b><span>추가 비용 없는 올인클루시브</span></li><li><b>웰컴 패키지 &amp; 식음료</b><span>승선 순간부터 특별한 환영</span></li><li><b>사우나 무제한 · 공연장 VIP석</b><span>휴식도 무대도 가장 좋은 자리</span></li><li><b>프리미엄 단독 기항지 관광</b><span>스위트 고객만의 특별 코스</span></li></ul>
-      <p class="mkick" style="margin-top:24px">모두투어 고객 전용 케어 서비스</p>
-      <ul class="mcare"><li><b>전문 인솔자 동행</b><span>승선부터 하선까지 든든하게</span></li><li><b>한국인 승무원 상주</b><span>주요 데스크에서 한국어로</span></li><li><b>한국어 선상 신문</b><span>매일 신문과 안내문 제공</span></li></ul>
+  </div>
+</section>
+<section id="americas" style="scroll-margin-top:58px">
+  <div class="band">
+    <div class="band-img"><img src="../assets/hd/alaska.jpg" alt="빙하를 배경으로 항해하는 노르웨이지언 앙코르호" loading="lazy"></div>
+    <div class="band-in">
+      <p class="eyebrow2">미주 크루즈</p>
+      <h2>빙하에서 태평양의 낙원까지</h2>
+      <p class="sub">알래스카의 대자연과 하와이·타히티의 푸른 바다를 한 번의 항해로</p>
+      <div class="rule"></div>
     </div>
-  </section>
-
-  
-    <section class="msec mreg" id="m-europe" style="--ac:#1D4E5C">
-      <div class="mw">
-        <p class="mreg-no">02 EUROPE</p>
-        <h2 class="mh2">품격으로 완성하는 대륙의 바다</h2>
-        <p class="msub">눈을 뜨면 새로운 지중해, 거대한 피오르드 사이로</p>
-      </div>
-      <figure class="mreg-hero"><img src="../assets/med.jpg" alt="지중해를 항해하는 코스타 토스카나호" loading="lazy"></figure>
-      <div class="mw">
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/med.jpg" alt="코스타 토스카나호" loading="lazy"></figure>
-        <p class="mp-ship">COSTA · 대한항공</p>
-        <h3 class="mp-title">서부지중해 코스타 크루즈</h3>
-        <p class="mp-meta">9박 11일 · 이탈리아 · 남프랑스 · 스페인 · 시칠리아</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>6,990,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
+  </div>
+  <div class="sec">
+    <div class="wrap">
+      <div class="glabel rv"><b>알래스카 · 미서부</b><i></i></div>
+      <article class="pcard rv">
+        <figure><img src="../assets/alaska.jpg" alt="글레이셔 베이를 항해하는 노르웨이지언 앙코르호" loading="lazy"><span class="days">10일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">미주</span><span class="chip gold">추천 상품</span></div>
+          <p class="ship">노르웨이지언 앙코르호</p>
+          <h3>알래스카 NCL 크루즈</h3>
+          <p class="meta">시애틀 · 3대 기항지 · 글레이셔 베이 국립공원<i>·</i>10일</p>
+          <p class="route"><b>항해 여정</b>시애틀 → 해상 → 주노 → 스캐그웨이 → 글레이셔 베이 → 케치칸 → 빅토리아 → 시애틀</p>
+          <ul class="pts"><li><b>오션뷰 발코니 업그레이드</b><span>빙하를 객실에서 독차지</span></li><li><b>크루즈 전문 인솔자 동행</b><span>처음이어도 든든하게</span></li><li><b>선내 와이파이 1인 150분</b><span>감동을 바로 공유</span></li><li><b>선상 크레딧 선실당 $100</b><span>스파·바·쇼핑 자유롭게</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>6,490,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>27. 5 ~ 9 · 매주 토 출발</span><span>상품코드 FNQP31KENC</span></p>
         </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>사보나 → 마르세유 → 바르셀로나 → 팔마 데 마요르카 → 해상 → 팔레르모 → 치비타베키아(로마) → 사보나</p>
-          <ul class="mp-points"><li><b>오션뷰 발코니 업그레이드</b><span>테라스에서 맞는 지중해의 아침</span></li><li><b>기항지 관광 전 일정 포함</b><span>항구마다의 명소를 빠짐없이</span></li><li><b>현지 경비 · 선내 팁 포함</b><span>가이드·기사 경비까지 걱정 없이</span></li><li><b>크루즈 전문 인솔자 동행</b><span>선상부터 기항지까지 한결같이</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>185,010톤</dd></div><div><dt>승선 정원</dt><dd>6,730명</dd></div><div><dt>총 층수</dt><dd>20층</dd></div><div><dt>길이</dt><dd>337M</dd></div></dl>
-          <p class="mp-foot">26. 11 ~ 27. 10 · 특정일 목 출발 <span>FEQP11OZC</span></p>
-        </details>
       </article>
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/nordic.jpg" alt="MSC 유리비아호" loading="lazy"></figure>
-        <p class="mp-ship">MSC · 유리비아호</p>
-        <h3 class="mp-title">북유럽 피오르드 MSC 크루즈</h3>
-        <p class="mp-meta">8박 10일 · 덴마크 · 노르웨이 · 독일</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>7,990,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
+      <article class="pcard rv">
+        <figure><img src="../assets/westus.jpg" alt="미서부 4대 캐년과 크루즈" loading="lazy"><span class="days">10일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">미주</span></div>
+          <p class="ship">로얄캐리비안 · 대한항공</p>
+          <h3>미서부 4대 캐년 · 로얄캐리비안 크루즈</h3>
+          <p class="meta">4대 캐년 · 멕시코 크루즈 · 로스앤젤레스 시티투어<i>·</i>10일</p>
+          <p class="route"><b>항해 여정</b>라스베가스 → 4대 캐년 → 라스베가스 → 바스토 → 로스앤젤레스 → 해상 → 엔세나다(멕시코) → 로스앤젤레스</p>
+          <ul class="pts"><li><b>오션뷰 발코니 업그레이드</b><span>태평양의 노을을 테라스에서</span></li><li><b>미서부 전문 가이드 동반 승선</b><span>육상부터 선상까지 한 사람이</span></li><li><b>기사·가이드 경비 · 승무원 팁 포함</b><span>여행 중 경비 부담은 가볍게</span></li><li><b>4대 캐년 + 로스앤젤레스 시티투어</b><span>대자연과 도시를 한 번에</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>6,490,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>27. 2 ~ 9 · 매주 월 출발</span><span>상품코드 NWQP01KEOV</span></p>
         </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>코펜하겐 → 해상 → 헬레쉴트 → 게이랑에르 → 올레순 → 플롬 → 해상 → 킬 → 코펜하겐</p>
-          <ul class="mp-points"><li><b>오션뷰 발코니 업그레이드</b><span>테라스에서 맞는 북해의 아침</span></li><li><b>기항지 관광 전 일정 포함</b><span>게이랑에르·플롬까지 빠짐없이</span></li><li><b>현지 경비 · 선내 팁 포함</b><span>가이드·기사 경비까지 걱정 없이</span></li><li><b>크루즈 전문 인솔자 동행</b><span>선상부터 기항지까지 한결같이</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>184,000톤</dd></div><div><dt>승선 정원</dt><dd>6,300명</dd></div><div><dt>총 층수</dt><dd>19층</dd></div><div><dt>길이</dt><dd>331M</dd></div></dl>
-          <p class="mp-foot">27. 6 ~ 9 · 특정일 토 출발 <span>FNQP21SKS</span></p>
-        </details>
+      </article><div class="glabel rv"><b>하와이 · 타히티</b><i></i></div>
+      <article class="pcard rv">
+        <figure><img src="../assets/hawaii.jpg" alt="하와이 바다에 정박한 프라이드 오브 아메리카호" loading="lazy"><span class="days">10일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">미주</span><span class="chip gold">추천 상품</span></div>
+          <p class="ship">프라이드 오브 아메리카호</p>
+          <h3>하와이 NCL 크루즈</h3>
+          <p class="meta">호놀룰루 · 마우이 · 힐로 · 코나 · 카우아이<i>·</i>10일</p>
+          <p class="route"><b>항해 여정</b>호놀룰루 → 마우이 → 힐로 → 코나 → 카우아이 → 호놀룰루</p>
+          <ul class="pts"><li><b>발코니 객실 · 4개 섬 일주</b><span>오아후부터 카우아이까지 한 번에</span></li><li><b>마우이·카우아이 1박 정박</b><span>밤까지 여유롭게 누리는 섬 체류</span></li><li><b>한국인 가이드 이웃섬 투어 4회</b><span>렌터카 걱정 없이 핵심 명소만</span></li><li><b>대한항공 직항 · 와이키키 숙박</b><span>하얏트 리젠시 1박으로 마무리</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>12,890,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>26. 12. 5 ~ 27. 3. 27 · 매주 토 출발</span><span>상품코드 FNQP77KEP</span></p>
+        </div>
       </article>
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/meddeck.jpg" alt="지중해를 향한 선상 선데크" loading="lazy"></figure>
-        <p class="mp-ship">ROYAL CARIBBEAN · 대한항공</p>
-        <h3 class="mp-title">동부지중해 로얄캐리비안 크루즈</h3>
-        <p class="mp-meta">11일 · 이탈리아 · 그리스 · 튀르키예</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>8,190,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
+      <article class="pcard rv">
+        <figure><img src="../assets/tahiti.jpg" alt="보라보라의 폴 고갱호" loading="lazy"><span class="days">11일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">미주</span><span class="chip gold">럭셔리</span></div>
+          <p class="ship">폴 고갱호</p>
+          <h3>타히티 폴 고갱 럭셔리 크루즈</h3>
+          <p class="meta">타히티 · 보라보라 · 라이아테아 · 무레아<i>·</i>11일</p>
+          <p class="route"><b>항해 여정</b>타히티 → 후아히네 → 라이아테아 → 타하아 → 보라보라(2박) → 무레아 → 타히티</p>
+          <ul class="pts"><li><b>럭셔리 발코니 · 올인클루시브</b><span>다이닝·주류·와이파이·팁까지</span></li><li><b>보라보라 2일 기항 · 전용 모투</b><span>프라이빗 비치와 에메랄드 라군</span></li><li><b>4개 섬 기항지 투어 포함</b><span>골프 라운딩까지 추가 요금 없이</span></li><li><b>출발 확정 · 인솔자 동행</b><span>인터컨티넨탈 리조트 2박까지</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>22,900,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>27. 10. 22 · 27. 12. 3 · 단 2회 출발</span><span>상품코드 FPQP50KET</span></p>
         </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>로마(치비타베키아) 승선 → 산토리니 · 미코노스 · 지중해</p>
-          <ul class="mp-points"><li><b>오션뷰 발코니 업그레이드</b><span>에게해를 품은 프라이빗 베란다</span></li><li><b>대한항공 로마 직항</b><span>이동은 짧게, 여행은 길게</span></li><li><b>산토리니 · 미코노스 기항</b><span>에게해의 두 섬을 한 번에</span></li><li><b>인솔자 동행 · 벤츠 의전</b><span>도착부터 귀국까지 세심하게</span></li></ul>
-          <dl class="mp-specs"><div><dt>선박 규모</dt><dd>169,000톤급</dd></div><div><dt>선사</dt><dd>로얄캐리비안</dd></div></dl>
-          <p class="mp-foot">출발일 상담 </p>
-        </details>
-      </article></div>
-    </section>
-  
-    <section class="msec mreg" id="m-americas" style="--ac:#4A5E3E">
-      <div class="mw">
-        <p class="mreg-no">03 AMERICAS</p>
-        <h2 class="mh2">빙하에서 캐년까지, 대자연의 스케일</h2>
-        <p class="msub">눈부신 빙하를 발코니 앞에 두고, 붉은 협곡과 멕시코의 햇살을 한 번에</p>
-      </div>
-      <figure class="mreg-hero"><img src="../assets/alaska.jpg" alt="빙하를 배경으로 항해하는 노르웨이지언 앙코르호" loading="lazy"></figure>
-      <div class="mw">
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/deck.jpg" alt="글레이셔 베이를 항해하는 노르웨이지언 앙코르호" loading="lazy"></figure>
-        <p class="mp-ship">NCL · 노르웨이지언 앙코르호</p>
-        <h3 class="mp-title">알래스카 NCL 크루즈</h3>
-        <p class="mp-meta">10일 · 시애틀 · 3대 기항지 · 글레이셔 베이 국립공원</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>6,490,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
-        </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>시애틀 → 해상 → 주노 → 스캐그웨이 → 글레이셔 베이 → 케치칸 → 빅토리아 → 시애틀</p>
-          <ul class="mp-points"><li><b>오션뷰 발코니 업그레이드</b><span>빙하를 객실에서 독차지</span></li><li><b>크루즈 전문 인솔자 동행</b><span>처음이어도 든든하게</span></li><li><b>선내 와이파이 1인 150분</b><span>감동을 바로 공유</span></li><li><b>선상 크레딧 선실당 $100</b><span>스파·바·쇼핑 자유롭게</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>169,116톤</dd></div><div><dt>승선 정원</dt><dd>3,958명</dd></div><div><dt>총 층수</dt><dd>16층</dd></div><div><dt>길이</dt><dd>333M</dd></div></dl>
-          <p class="mp-foot">27. 5 ~ 9 · 매주 토 출발 <span>FNQP31KENC</span></p>
-        </details>
       </article>
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/westus.jpg" alt="미서부 4대 캐년과 크루즈" loading="lazy"></figure>
-        <p class="mp-ship">ROYAL CARIBBEAN · 대한항공</p>
-        <h3 class="mp-title">미서부 4대 캐년 &amp; 로얄캐리비안 크루즈</h3>
-        <p class="mp-meta">10일 · 4대 캐년 · 멕시코 크루즈 · LA 시티투어</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>6,490,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
-        </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>라스베가스 → 4대 캐년 → 라스베가스 → 바스토 → 로스앤젤레스 → 해상 → 엔세나다(멕시코) → 로스앤젤레스</p>
-          <ul class="mp-points"><li><b>오션뷰 발코니 업그레이드</b><span>태평양의 노을을 테라스에서</span></li><li><b>미서부 전문 가이드 동반 승선</b><span>육상부터 선상까지 한 사람이</span></li><li><b>기사·가이드 경비 &amp; 승무원 팁 포함</b><span>여행 중 경비 부담은 가볍게</span></li><li><b>4대 캐년 + LA 시티투어</b><span>대자연과 도시를 한 번에</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>168,666톤</dd></div><div><dt>승선 정원</dt><dd>4,182명</dd></div><div><dt>총 층수</dt><dd>16층</dd></div><div><dt>길이</dt><dd>348M</dd></div></dl>
-          <p class="mp-foot">27. 2 ~ 9 · 매주 월 출발 <span>NWQP01KEOV</span></p>
-        </details>
-      </article></div>
-    </section>
-  
-    <section class="msec mreg" id="m-polynesia" style="--ac:#A2553A">
-      <div class="mw">
-        <p class="mreg-no">04 POLYNESIA</p>
-        <h2 class="mh2">태평양의 푸른 낙원으로 떠나는 특별한 항해</h2>
-        <p class="msub">하와이의 네 섬을 하나의 크루즈로, 신들의 섬 타히티까지</p>
-      </div>
-      <figure class="mreg-hero"><img src="../assets/tahiti.jpg" alt="보라보라 해역에 정박한 폴 고갱호" loading="lazy"></figure>
-      <div class="mw">
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/hawaii.jpg" alt="하와이 바다에 정박한 프라이드 오브 아메리카호" loading="lazy"></figure>
-        <p class="mp-ship">NCL · 프라이드 오브 아메리카호</p>
-        <h3 class="mp-title">하와이 NCL 크루즈</h3>
-        <p class="mp-meta">10일 · 호놀룰루 · 마우이 · 힐로 · 코나 · 카우아이</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>12,890,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
-        </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>호놀룰루 → 마우이 → 힐로 → 코나 → 카우아이 → 호놀룰루</p>
-          <ul class="mp-points"><li><b>발코니 객실 &amp; 4개 섬 일주</b><span>오아후부터 카우아이까지 한 번에</span></li><li><b>마우이·카우아이 1박 정박</b><span>밤까지 여유롭게 누리는 섬 체류</span></li><li><b>한국인 가이드 이웃섬 투어 4회</b><span>렌터카 걱정 없이 핵심 명소만</span></li><li><b>대한항공 직항 &amp; 와이키키 숙박</b><span>하얏트 리젠시 1박으로 마무리</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>80,439톤</dd></div><div><dt>승선 정원</dt><dd>2,180명</dd></div><div><dt>총 층수</dt><dd>15층</dd></div><div><dt>길이</dt><dd>281M</dd></div></dl>
-          <p class="mp-foot">26. 12. 5 ~ 27. 3. 27 · 매주 토 출발 <span>FNQP77KEP</span></p>
-        </details>
-      </article>
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/tahiti.jpg" alt="보라보라의 폴 고갱호" loading="lazy"></figure>
-        <p class="mp-ship">PAUL GAUGUIN · 폴 고갱호</p>
-        <h3 class="mp-title">타히티 폴 고갱 럭셔리 크루즈</h3>
-        <p class="mp-meta">11일 · 타히티 · 보라보라 · 라이아테아 · 무레아</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>22,900,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
-        </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>타히티 → 후아히네 → 라이아테아 → 타하아 → 보라보라(2박) → 무레아 → 타히티</p>
-          <ul class="mp-points"><li><b>럭셔리 발코니 &amp; 올인클루시브</b><span>다이닝·주류·와이파이·팁까지</span></li><li><b>보라보라 2일 기항 &amp; 전용 모투</b><span>프라이빗 비치와 에메랄드 라군</span></li><li><b>4개 섬 기항지 투어 포함</b><span>골프 라운딩까지 추가 요금 없이</span></li><li><b>출발 확정 &amp; 인솔자 동행</b><span>인터컨티넨탈 리조트 2박까지</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>19,200톤</dd></div><div><dt>승선 정원</dt><dd>330명</dd></div><div><dt>총 층수</dt><dd>7층</dd></div><div><dt>길이</dt><dd>154M</dd></div></dl>
-          <p class="mp-foot">27. 10. 22 · 27. 12. 3 · 단 2회 출발 <span>FPQP50KET</span></p>
-        </details>
-      </article></div>
-    </section>
-  
-    <section class="msec mreg" id="m-asia" style="--ac:#8A6A2A">
-      <div class="mw">
-        <p class="mreg-no">05 ASIA</p>
-        <h2 class="mh2">가까운 바다 위, 발코니에서 누리는 프리미엄 크루즈</h2>
-        <p class="msub">싱가포르의 해협에서 장강의 협곡까지</p>
-      </div>
-      <figure class="mreg-hero"><img src="../assets/genting.jpg" alt="노을 진 바다를 항해하는 겐팅드림호" loading="lazy"></figure>
-      <div class="mw">
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/nav.jpg" alt="로얄캐리비안 네비게이터호" loading="lazy"></figure>
-        <p class="mp-ship">ROYAL CARIBBEAN · 네비게이터호</p>
-        <h3 class="mp-title">싱가포르 · 페낭 · 푸켓 크루즈</h3>
-        <p class="mp-meta">7일 · 싱가포르 · 페낭 · 푸켓</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>3,890,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
-        </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>싱가포르 승선 → 페낭 → 푸켓 → 싱가포르 하선 (크루즈 4박)</p>
-          <ul class="mp-points"><li><b>기항지 관광 올인클루시브</b><span>페낭·푸켓 명소까지</span></li><li><b>전문 인솔자 동행</b><span>승선부터 하선까지 든든하게</span></li><li><b>발코니 객실 업그레이드</b><span>열대의 바다를 품는 7일</span></li><li><b>노팁 · 노옵션 · 노쇼핑</b><span>일정표에 없는 지출 없음</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>139,999톤</dd></div><div><dt>승선 정원</dt><dd>3,388명</dd></div><div><dt>총 층수</dt><dd>15층</dd></div><div><dt>길이</dt><dd>311M</dd></div></dl>
-          <p class="mp-foot">27. 6. 6 ~ 10. 6 · 특정일 출발 <span>FAQP20KEB</span></p>
-        </details>
-      </article>
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/genting.jpg" alt="겐팅드림호" loading="lazy"></figure>
-        <p class="mp-ship">GENTING DREAM · 겐팅드림호</p>
-        <h3 class="mp-title">싱가포르 · 말라카 크루즈</h3>
-        <p class="mp-meta">5일 · 싱가포르 · 말라카 · 발코니 2박</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>올인클루시브</span>3,990,000<em>원~</em></p><p class="mprice"><span>자유형</span>2,990,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/package/115778006" target="_blank" rel="noopener">상품 보기</a>
-        </div>
-        <a class="m-tlink" href="https://www.modetour.com/package/116210334" target="_blank" rel="noopener">자유형 상품 보기</a>
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>싱가포르 1박 → 겐팅드림호 승선 → 말라카 기항 → 싱가포르 하선</p>
-          <ul class="mp-points"><li><b>발코니 객실 2박</b><span>18층 15만 톤의 프라이빗 베란다</span></li><li><b>걷는 유산, 듣는 역사</b><span>말라카 유네스코 구시가지 &amp; 배틀박스 해설</span></li><li><b>두 도시의 페라나칸 테이블</b><span>주챗·노냐 정찬, 칠리크랩, 딤섬까지</span></li><li><b>노쇼핑 · 노옵션 · 노팁</b><span>입장료·식사·선상팁까지 포함</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>150,695톤</dd></div><div><dt>승선 정원</dt><dd>3,352명</dd></div><div><dt>총 층수</dt><dd>18층</dd></div><div><dt>길이</dt><dd>335M</dd></div></dl>
-          <p class="mp-foot">26. 12 ~ 27. 5 · 매주 토 출발 <span>FAQP50KE5 · FAQP507C</span></p>
-        </details>
-      </article>
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/disney.jpg" alt="디즈니 어드벤처호" loading="lazy"></figure>
-        <p class="mp-ship">DISNEY CRUISE LINE · 디즈니 어드벤처호</p>
-        <h3 class="mp-title">디즈니 어드벤처 싱가포르 크루즈</h3>
-        <p class="mp-meta">6일 · 싱가포르 1박 · 전일 해상 · 오션 베란다</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>오션 베란다</span>3,490,000<em>원~</em></p><p class="mprice"><span>컨시어지 베란다 · 비즈니스</span>8,890,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
-        </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>싱가포르 1박 → 디즈니 어드벤처호 승선 → 전일 해상 → 싱가포르 하선</p>
-          <ul class="mp-points"><li><b>오션 베란다 발코니 객실</b><span>바다 위 디즈니만의 프라이빗 공간</span></li><li><b>7대 테마 &amp; 선상 어트랙션</b><span>디즈니·픽사·마블, 브로드웨이 쇼까지</span></li><li><b>대한항공 직항 &amp; 싱가포르 1박</b><span>오키드 호텔 숙박으로 여유롭게</span></li><li><b>자유여행 &amp; 전일 해상 휴양</b><span>일정 구애 없이 가족 페이스로</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>208,108톤</dd></div><div><dt>승선 정원</dt><dd>4,222명</dd></div><div><dt>총 층수</dt><dd>19층</dd></div><div><dt>길이</dt><dd>343M</dd></div></dl>
-          <p class="mp-foot">매주 일요일 출발 <span>FAQA21KE</span></p>
-        </details>
-      </article>
-      <article class="mp">
-        <figure class="mp-fig"><img src="../assets/changjiang.jpg" alt="장강삼협 협곡을 지나는 비스타 크루즈" loading="lazy"></figure>
-        <p class="mp-ship">VISTA CRUISES · 비스타 크루즈</p>
-        <h3 class="mp-title">장강삼협 크루즈</h3>
-        <p class="mp-meta">6일 · 충칭 · 장강삼협 · 협곡 파노라마</p>
-        <div class="mp-buy">
-          <div class="mp-prices"><p class="mprice"><span>1인 · 2인 1실</span>2,890,000<em>원~</em></p></div>
-          <a class="m-btn" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">상품 보기</a>
-        </div>
-        
-        <details class="mp-more">
-          <summary>운항 여정 · 포함 사항 · 제원</summary>
-          <p class="mp-route"><span>운항 여정</span>인천 출발 → 충칭 1박 → 크루즈 3박 → 충칭 1박 → 인천 도착</p>
-          <ul class="mp-points"><li><b>전 객실 발코니 캐빈</b><span>문을 열면 협곡의 파노라마</span></li><li><b>기항지 관광 올인클루시브</b><span>협곡과 유적을 한 번에</span></li><li><b>초특급 호텔 · 고속열차 1등석</b><span>육상 일정까지 품격 있게</span></li><li><b>봉연삼국쇼 관람</b><span>노팁 · 노쇼핑 · 노옵션</span></li></ul>
-          <dl class="mp-specs"><div><dt>총 톤수</dt><dd>17,000톤</dd></div><div><dt>승선 정원</dt><dd>650명</dd></div><div><dt>총 층수</dt><dd>7층</dd></div><div><dt>길이</dt><dd>149.9M</dd></div></dl>
-          <p class="mp-foot">매주 금 출발 <span>FAQP90CA01</span></p>
-        </details>
-      </article></div>
-    </section>
-
-  <section class="mclose">
-    <div class="mw">
-      <p class="mkick" style="color:#E09A76">RESERVATION</p>
-      <h2 class="mh2" style="margin-top:10px">다음 항해는,<br>당신의 계절에 맞춰 출발합니다</h2>
-      <p>상품코드를 말씀하시면 더 빠르게 안내받으실 수 있습니다.</p>
-      <a class="m-btn" href="tel:1544-5252">1544-5252 상담</a>
-      <ul class="mnotice"><li>표기 요금은 모두 1인 기준 정가이며, 출발일·객실 등급·잔여 좌석에 따라 달라질 수 있습니다.</li><li>상품별 포함·불포함 사항과 취소 규정은 모두투어 상품 페이지 및 여행약관을 따릅니다.</li><li>모두의 크루즈는 성인 기준 한 객실에 최대 3인까지 이용 가능하며, 3·4번째 승객 요금은 성인 2인과 동일 객실 사용 조건입니다.</li><li>스위트 객실의 세부 등급과 위치는 상담 시 안내하며, 선상 프로그램·공연 라인업은 운항 일정에 따라 달라질 수 있습니다.</li><li>본 페이지는 상품 안내를 위한 기획전으로, 계약 조건은 모두투어 홈페이지 및 여행약관이 우선합니다.</li></ul>
-      <p class="mcopy">MODETOUR CRUISE COLLECTION 2027</p>
     </div>
-  </section>
+  </div>
+</section>
+<section id="asia" style="scroll-margin-top:58px">
+  <div class="band">
+    <div class="band-img"><img src="../assets/hd/malacca.jpg" alt="말라카 강변의 오후 풍경" loading="lazy"></div>
+    <div class="band-in">
+      <p class="eyebrow2">동남아 크루즈</p>
+      <h2>가까운 바다 위, 가장 편안한 프리미엄</h2>
+      <p class="sub">싱가포르에서 페낭·푸켓까지, 짧은 비행 뒤에 펼쳐지는 6일의 항해</p>
+      <div class="rule"></div>
+    </div>
+  </div>
+  <div class="sec">
+    <div class="wrap">
+      
+      <article class="pcard rv">
+        <figure><img src="../assets/nav.jpg" alt="로얄캐리비안 네비게이터호" loading="lazy"><span class="days">7일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">동남아</span><span class="chip gold">추천 상품</span></div>
+          <p class="ship">로얄캐리비안 네비게이터호</p>
+          <h3>싱가포르 · 페낭 · 푸켓 크루즈</h3>
+          <p class="meta">싱가포르 · 페낭 · 푸켓<i>·</i>7일</p>
+          <p class="route"><b>항해 여정</b>싱가포르 승선 → 페낭 → 푸켓 → 싱가포르 하선 (크루즈 4박)</p>
+          <ul class="pts"><li><b>기항지 관광 올인클루시브</b><span>페낭·푸켓 명소까지</span></li><li><b>전문 인솔자 동행</b><span>승선부터 하선까지 든든하게</span></li><li><b>발코니 객실 업그레이드</b><span>열대의 바다를 품는 7일</span></li><li><b>노팁 · 노옵션 · 노쇼핑</b><span>일정표에 없는 지출 없음</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>3,890,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>27. 6. 6 ~ 10. 6 · 특정일 출발</span><span>상품코드 FAQP20KEB</span></p>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <figure><img src="../assets/genting.jpg" alt="겐팅드림호" loading="lazy"><span class="days">5일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">동남아</span><span class="chip gold">신규 상품</span></div>
+          <p class="ship">겐팅드림호</p>
+          <h3>싱가포르 · 말라카 크루즈</h3>
+          <p class="meta">싱가포르 · 말라카 · 발코니 2박<i>·</i>5일</p>
+          <p class="route"><b>항해 여정</b>싱가포르 1박 → 겐팅드림호 승선 → 말라카 기항 → 싱가포르 하선</p>
+          <ul class="pts"><li><b>발코니 객실 2박</b><span>18층 15만 톤의 프라이빗 베란다</span></li><li><b>걷는 유산, 듣는 역사</b><span>말라카 유네스코 구시가지 · 배틀박스 해설</span></li><li><b>두 도시의 페라나칸 테이블</b><span>주챗·노냐 정찬, 칠리크랩, 딤섬까지</span></li><li><b>노쇼핑 · 노옵션 · 노팁</b><span>입장료·식사·선상팁까지 포함</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>올인클루시브</span><b>3,990,000</b><em>원~</em></p><p class="price sub"><span>자유형</span><b>2,990,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/package/115778006" target="_blank" rel="noopener">자세히 보기 →</a>
+              <a class="btn sm line" href="https://www.modetour.com/package/116210334" target="_blank" rel="noopener">자유형 상품 보기</a>
+            </div>
+          </div>
+          <p class="pfoot"><span>26. 12 ~ 27. 5 · 매주 토 출발</span><span>상품코드 FAQP50KE5 · FAQP507C</span></p>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <figure><img src="../assets/disney.jpg" alt="디즈니 어드벤처호" loading="lazy"><span class="days">6일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">동남아</span><span class="chip gold">가족 여행</span></div>
+          <p class="ship">디즈니 어드벤처호</p>
+          <h3>디즈니 어드벤처 싱가포르 크루즈</h3>
+          <p class="meta">싱가포르 1박 · 전일 해상 · 오션 베란다<i>·</i>6일</p>
+          <p class="route"><b>항해 여정</b>싱가포르 1박 → 디즈니 어드벤처호 승선 → 전일 해상 → 싱가포르 하선</p>
+          <ul class="pts"><li><b>오션 베란다 발코니 객실</b><span>바다 위 디즈니만의 프라이빗 공간</span></li><li><b>7대 테마 · 선상 어트랙션</b><span>디즈니·픽사·마블, 브로드웨이 쇼까지</span></li><li><b>대한항공 직항 · 싱가포르 1박</b><span>오키드 호텔 숙박으로 여유롭게</span></li><li><b>자유여행 · 전일 해상 휴양</b><span>일정 구애 없이 가족 페이스로</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>오션 베란다</span><b>3,490,000</b><em>원~</em></p><p class="price sub"><span>컨시어지 베란다 · 비즈니스</span><b>8,890,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>매주 일요일 출발</span><span>상품코드 FAQA21KE</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="china" style="scroll-margin-top:58px">
+  <div class="band">
+    <div class="band-img band-solid"></div>
+    <div class="band-in">
+      <p class="eyebrow2">중국 크루즈</p>
+      <h2>협곡의 파노라마를 객실에서</h2>
+      <p class="sub">장강삼협을 따라 흐르는 6일, 전 객실 발코니의 강 위 여행</p>
+      <div class="rule"></div>
+    </div>
+  </div>
+  <div class="sec">
+    <div class="wrap">
+      
+      <article class="pcard rv">
+        <figure><img src="../assets/changjiang.jpg" alt="장강삼협 협곡을 지나는 비스타 크루즈" loading="lazy"><span class="days">6일</span></figure>
+        <div class="pbody">
+          <div class="chips"><span class="chip">중국</span><span class="chip gold">강 크루즈</span></div>
+          <p class="ship">비스타 크루즈</p>
+          <h3>장강삼협 크루즈</h3>
+          <p class="meta">충칭 · 장강삼협 · 협곡 파노라마<i>·</i>6일</p>
+          <p class="route"><b>항해 여정</b>인천 출발 → 충칭 1박 → 크루즈 3박 → 충칭 1박 → 인천 도착</p>
+          <ul class="pts"><li><b>전 객실 발코니 캐빈</b><span>문을 열면 협곡의 파노라마</span></li><li><b>기항지 관광 올인클루시브</b><span>협곡과 유적을 한 번에</span></li><li><b>초특급 호텔 · 고속열차 1등석</b><span>육상 일정까지 품격 있게</span></li><li><b>봉연삼국쇼 관람</b><span>노팁 · 노쇼핑 · 노옵션</span></li></ul>
+          <div class="buy">
+            <p class="price"><span>1인 · 2인 1실</span><b>2,890,000</b><em>원~</em></p>
+            <div class="btns2">
+              <a class="btn sm navy" href="https://www.modetour.com/promotion/1559" target="_blank" rel="noopener">자세히 보기 →</a>
+              
+            </div>
+          </div>
+          <p class="pfoot"><span>매주 금 출발</span><span>상품코드 FAQP90CA01</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 </main>
+<div class="notice"><div class="wrap"><h4>예약 전 확인해 주세요</h4><ul><li>표기 요금은 모두 1인 기준 정가이며, 출발일·객실 등급·잔여 좌석에 따라 달라질 수 있습니다.</li><li>상품별 포함·불포함 사항과 취소 규정은 모두투어 상품 페이지 및 여행약관을 따릅니다.</li><li>모두의 크루즈는 성인 기준 한 객실에 최대 3인까지 이용 가능하며, 3·4번째 승객 요금은 성인 2인과 동일 객실 사용 조건입니다.</li><li>스위트 객실의 세부 등급과 위치는 상담 시 안내하며, 선상 프로그램·공연 라인업은 운항 일정에 따라 달라질 수 있습니다.</li><li>본 페이지는 상품 안내를 위한 기획전으로, 계약 조건은 모두투어 홈페이지 및 여행약관이 우선합니다.</li></ul></div></div>
+<footer class="foot"><div class="wrap">
+  <img src="../assets/logo-white.png" alt="모두투어">
+  <p class="ft">2027 크루즈 기획전 · 모두의 크루즈<br>표기 요금은 1인 기준 정가입니다.</p>
+  <div class="fl"><a href="https://www.modetour.com/promotion/1466" target="_blank" rel="noopener">모두의 크루즈 기획전</a><a href="index.html">PC 버전</a><a href="../index.html">시안 목록</a></div>
+</div></footer>
 
-<div class="mbar">
-  <a href="tel:1544-5252">전화 상담</a>
-  <a class="primary" href="#m-charter">모두의 크루즈</a>
-</div>
+
 <script>
 (function(){
-  var frames=[].slice.call(document.querySelectorAll('.mfr')), spots=[].slice.call(document.querySelectorAll('.mspot'));
-  function pick(i){ frames.forEach(function(f,k){f.classList.toggle('on',k===i);});
-    spots.forEach(function(s,k){s.classList.toggle('on',k===i);}); }
-  spots.forEach(function(s){ s.addEventListener('click',function(){ pick(+s.dataset.i); }); });
+  var bg=[].slice.call(document.querySelectorAll('.hero-bg img'));
+  var th=[].slice.call(document.querySelectorAll('.hero-thumbs button'));
+  var cur=0,timer;
+  function go(n){cur=(n+bg.length)%bg.length;
+    bg.forEach(function(im,i){im.classList.toggle('on',i===cur)});
+    th.forEach(function(b,i){b.classList.toggle('on',i===cur)});}
+  function play(){stop();timer=setInterval(function(){go(cur+1)},5200)}
+  function stop(){if(timer)clearInterval(timer)}
+  th.forEach(function(b,i){b.addEventListener('click',function(){go(i);play()})});
+  go(0);play();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.06});
+  [].forEach.call(document.querySelectorAll('.rv'),function(el){io.observe(el)});
+  var links=[].slice.call(document.querySelectorAll('.tabs a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  var tb=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){var id=e.target.id;
+      links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+id)});}})},
+    {rootMargin:'-42% 0px -52% 0px',threshold:0});
+  secs.forEach(function(s){tb.observe(s)});
 })();
 </script>
+
 </body>
 </html>

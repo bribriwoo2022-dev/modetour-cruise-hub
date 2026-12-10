@@ -4,83 +4,82 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2027 크루즈 기획전 · 시안 A / B</title>
-<meta name="description" content="모두투어 2027 크루즈 기획전 디자인 시안 A·B — PC(800px)와 모바일 화면을 각각 확인할 수 있습니다.">
-<meta name="theme-color" content="#F5F6F8">
+<meta name="description" content="모두투어 2027 크루즈 기획전 디자인 시안 A·B — PC 800px 화면과 모바일 전용 화면을 각각 확인할 수 있습니다.">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{--ink:#12181D;--sub:#63707C;--line:#E1E6EB;--blue:#14549B}
 *{box-sizing:border-box}
-body{margin:0;background:#F5F6F8;color:var(--ink);word-break:keep-all;overflow-wrap:break-word;
-  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Malgun Gothic",sans-serif}
-.wrap{width:min(980px,calc(100% - 40px));margin:0 auto;padding:clamp(34px,5vw,64px) 0 56px}
-.top{font-size:11.5px;letter-spacing:.24em;font-weight:700;color:#8A98A4}
-h1{font-size:clamp(25px,3.2vw,38px);font-weight:900;letter-spacing:-.045em;line-height:1.2;margin:12px 0 10px}
-.lead{color:var(--sub);font-size:15px;line-height:1.85;max-width:64ch;margin:0}
-.lead b{color:var(--ink)}
-.row{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+body{margin:0;background:#fff;color:#111A2B;
+ font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Malgun Gothic",sans-serif;
+ font-size:16px;line-height:1.75;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(980px,calc(100% - 40px));margin:0 auto;padding:60px 0 70px}
+.top{display:flex;align-items:center;gap:12px}
+.top img{height:26px}
+.top span{font-size:13.5px;font-weight:800;color:#0F9E7C;background:#E9F9F2;padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(26px,3.4vw,40px);font-weight:900;letter-spacing:-.045em;line-height:1.25;margin:22px 0 0}
+.lead{color:#586880;font-size:16px;line-height:1.8;margin:12px 0 0;max-width:70ch}
+.row{margin-top:46px;padding-top:30px;border-top:1px solid #EDF1F6}
 .row-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.tag{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--blue)}
-.row-head h2{font-size:19px;font-weight:900;letter-spacing:-.03em;margin:0}
-.row-head p{flex-basis:100%;margin:6px 0 0;font-size:13.5px;color:var(--sub);line-height:1.7}
-.links{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
-@media (max-width:640px){.links{grid-template-columns:1fr}}
-a.card{display:block;background:#fff;border:1px solid var(--line);text-decoration:none;color:inherit;
-  transition:.22s;overflow:hidden}
-a.card:hover{transform:translateY(-2px);box-shadow:0 18px 40px -30px rgba(18,24,29,.4);border-color:#C6D2DC}
-.shot{aspect-ratio:16/9;overflow:hidden;background:#EDF1F5;border-bottom:1px solid var(--line);position:relative}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
-.shot.mo img{object-fit:contain;background:#EDF1F5}
-.meta{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px}
-.meta b{font-size:14.5px;font-weight:800;letter-spacing:-.02em}
-.meta span{font-size:11.5px;color:#8A98A4;letter-spacing:.02em}
-.go{color:var(--blue);font-weight:800;font-size:12.5px;white-space:nowrap}
-.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:#93A0AC;line-height:1.8}
+.tag{font-size:13px;font-weight:900;letter-spacing:.04em;color:#fff;background:#0B1F3A;padding:6px 12px;border-radius:999px}
+.tag.b{background:linear-gradient(120deg,#0F9E7C,#1D6FE0)}
+.row-head h2{font-size:23px;font-weight:900;letter-spacing:-.035em;margin:0}
+.row-head p{flex-basis:100%;margin:8px 0 0;font-size:15px;color:#586880;line-height:1.7}
+.links{display:grid;grid-template-columns:1.55fr 1fr;gap:16px;margin-top:20px}
+@media (max-width:720px){.links{grid-template-columns:1fr}}
+a.card{display:block;background:#fff;border:1px solid #E9EEF5;border-radius:18px;overflow:hidden;transition:.22s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 26px 50px -38px rgba(17,26,43,.6);border-color:#CFDDEB}
+a.card .shot{background:#F2F6FA;overflow:hidden}
+a.card .shot img{width:100%;display:block}
+a.card .shot img{width:100%;height:400px;object-fit:cover;object-position:top center;display:block}
+@media (max-width:720px){a.card .shot img{height:300px}}
+a.card .meta{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 18px}
+a.card .meta b{font-size:15.5px;font-weight:900}
+a.card .meta span{font-size:14.5px;font-weight:800;color:#1D6FE0}
+.note{margin-top:46px;background:#F7FAFD;border:1px solid #E9F0F7;border-radius:18px;padding:24px 26px}
+.note h3{font-size:16px;font-weight:900;margin:0 0 8px}
+.note li{font-size:14.5px;color:#4C5F76;line-height:1.8;padding-left:12px;position:relative}
+.note ul{margin:0;padding:0;list-style:none}
+.note li::before{content:"·";position:absolute;left:2px}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p class="top">MODETOUR · 2027 CRUISE COLLECTION</p>
-  <h1>2027 전세계 크루즈 기획전 — 시안 A · B</h1>
-  <p class="lead">두 시안 모두 <b>PC는 폭 800px 기준</b>으로 내용물을 맞췄고, <b>모바일은 별도 페이지</b>로 만들었습니다.
-    아래에서 PC(800px 기준)와 모바일 화면을 각각 눌러 확인하실 수 있습니다.</p>
+  <div class="top"><img src="assets/logo-dark.png" alt="모두투어"><span>2027 크루즈 기획전</span></div>
+  <h1>기획전 시안 A · B</h1>
+  <p class="lead">레퍼런스로 보여 주신 기획전처럼, 히어로 사진 위의 큰 한글 제목과 카테고리 탭, 상품 카드로 구성했습니다.
+  두 시안 모두 PC 800px 중앙 정렬과 모바일 전용 화면을 따로 두었고, 전화번호·작은 영문 라벨·베이지 배경은 넣지 않았습니다.</p>
 
-  <section class="row">
-    <div class="row-head">
-      <span class="tag">TYPE A</span>
-      <h2>Studio Editorial — 완전 재제작</h2>
-      <p>웜 화이트·스톤 바탕에 Pretendard 단일 서체. 명조·작은 박스·배지·스플릿 플랩을 모두 걷어내고 사진 중심으로 다시 잡았습니다.</p>
-    </div>
+  <div class="row">
+    <div class="row-head"><span class="tag">시안 A</span><h2>딥 오션 · 풀블리드 시네마틱</h2>
+      <p>바다 사진이 천천히 바뀌는 히어로, 딥 네이비와 골드 포인트, 스크롤에 따라 나타나는 연출. 지역마다 사진 밴드가 화면 폭 전체로 이어집니다.</p></div>
     <div class="links">
-      <a class="card" href="a/">
-        <div class="shot"><img src="assets/preview-a-pc.jpg" alt="시안 A PC 화면 미리보기"></div>
-        <div class="meta"><div><b>시안 A · PC</b><br><span>800px 기준 · 2000px 화면 대응</span></div><span class="go">열기 →</span></div>
-      </a>
-      <a class="card" href="a/mobile.html">
-        <div class="shot mo"><img src="assets/preview-a-mo.jpg" alt="시안 A 모바일 화면 미리보기"></div>
-        <div class="meta"><div><b>시안 A · 모바일</b><br><span>390px 전용 페이지</span></div><span class="go">열기 →</span></div>
-      </a>
+      <a class="card" href="a/index.html"><div class="shot pc"><img src="assets/preview-a-pc.jpg" alt="시안 A PC 화면"></div>
+        <div class="meta"><b>PC 화면 보기</b><span>800px 기준 →</span></div></a>
+      <a class="card" href="a/mobile.html"><div class="shot mo"><img src="assets/preview-a-mo.jpg" alt="시안 A 모바일 화면"></div>
+        <div class="meta"><b>모바일 화면 보기</b><span>390px 기준 →</span></div></a>
     </div>
-  </section>
+  </div>
 
-  <section class="row">
-    <div class="row-head">
-      <span class="tag">TYPE B</span>
-      <h2>Modern Marine — 틀 유지 · 보완</h2>
-      <p>로열 마린 기본에 지역별 포인트 컬러(골드·에메랄드·코랄·오커). 모두의 크루즈 설명을 브로셔 서사로 보강하고, 옆으로 흐르던 글씨 마퀴는 걷어냈습니다.</p>
-    </div>
+  <div class="row">
+    <div class="row-head"><span class="tag b">시안 B</span><h2>브라이트 마린 · 멀티컬러</h2>
+      <p>화사한 에메랄드-블루 그라데이션과 둥근 화이트 카드. 히어로는 끌거나 눌러서 사진을 넘기고, 지역마다 다른 포인트 컬러로 구분했습니다.</p></div>
     <div class="links">
-      <a class="card" href="b/">
-        <div class="shot"><img src="assets/preview-b-pc.jpg" alt="시안 B PC 화면 미리보기"></div>
-        <div class="meta"><div><b>시안 B · PC</b><br><span>800px 기준 · 2000px 화면 대응</span></div><span class="go">열기 →</span></div>
-      </a>
-      <a class="card" href="b/mobile.html">
-        <div class="shot mo"><img src="assets/preview-b-mo.jpg" alt="시안 B 모바일 화면 미리보기"></div>
-        <div class="meta"><div><b>시안 B · 모바일</b><br><span>390px 전용 페이지</span></div><span class="go">열기 →</span></div>
-      </a>
+      <a class="card" href="b/index.html"><div class="shot pc"><img src="assets/preview-b-pc.jpg" alt="시안 B PC 화면"></div>
+        <div class="meta"><b>PC 화면 보기</b><span>800px 기준 →</span></div></a>
+      <a class="card" href="b/mobile.html"><div class="shot mo"><img src="assets/preview-b-mo.jpg" alt="시안 B 모바일 화면"></div>
+        <div class="meta"><b>모바일 화면 보기</b><span>390px 기준 →</span></div></a>
     </div>
-  </section>
+  </div>
 
-  <p class="foot">표기 요금은 모두 1인 기준 정가이며, 출발일·객실 등급·잔여 좌석에 따라 달라질 수 있습니다.</p>
+  <div class="note">
+    <h3>확인해 주세요</h3>
+    <ul>
+      <li>두 시안 모두 상단에 <b>모바일 버전 / PC 버전</b> 전환 링크만 있고 전화번호는 없습니다.</li>
+      <li>표기 요금은 전 상품 <b>정가</b>이며, 모두의 크루즈 객실 4종과 상품 11종 가격은 통합 브로셔 기준입니다.</li>
+      <li>모바일 화면은 PC와 별도 페이지로 만들어 휴대폰에서 글자가 작아지지 않게 했습니다.</li>
+    </ul>
+  </div>
 </div>
 </body>
 </html>
