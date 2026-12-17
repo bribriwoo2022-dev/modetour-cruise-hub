@@ -228,11 +228,13 @@ em,i{font-style:normal}
 .close a{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:14.5px;font-weight:800;color:#0A6B80;border-bottom:1px solid #A9DEE9;padding-bottom:3px}
 
 /* ---------- card art / split ---------- */
-.hcard.art .himg{height:auto;min-height:0;aspect-ratio:2048/1257}
+.hcard.art .himg{height:auto;min-height:0;aspect-ratio:16/9}
 .hcard.art .himg img{object-fit:cover;object-position:center}
 .hcard.split{grid-template-columns:0.8fr 1.2fr}
 .hcard.split .himg{height:100%;min-height:360px;background:linear-gradient(165deg,#22638A 0%,#0B3149 100%)}
 .hcard.split .himg img{object-fit:contain;object-position:center}
+.hcard.split .himg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;pointer-events:none;
+ background:linear-gradient(to top,#0B3149 0%,rgba(11,49,73,.97) 10%,rgba(11,49,73,.72) 34%,rgba(11,49,73,.34) 64%,rgba(11,49,73,0) 100%)}
 .hcard.split .hbody{justify-content:center;padding:30px 34px}
 
 /* ---------- 2열 카드 좌우 수평 정렬 ---------- */
