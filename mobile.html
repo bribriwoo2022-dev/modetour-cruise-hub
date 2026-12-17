@@ -92,7 +92,7 @@ em,i{font-style:normal}
 
 /* ---------- 모두의 크루즈 (single) ---------- */
 .single{position:relative;overflow:hidden;isolation:isolate;padding:clamp(88px,11vh,140px) 0 clamp(110px,14vh,170px);
- min-height:max(950px,100vh);display:flex;align-items:flex-start}
+ min-height:max(950px,100vh);display:flex;align-items:flex-start;scroll-margin-top:70px}
 .single::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:120px;z-index:1;pointer-events:none;
  background:linear-gradient(180deg,rgba(255,255,255,0),#fff 88%)}
 .single-bg{position:absolute;inset:0;z-index:-3}
@@ -275,7 +275,7 @@ body{font-size:16px;line-height:1.7}
 .gnav a::before{width:6px;height:6px}
 .gnav a.on::after{left:9px;right:9px;height:2px}
 
-.single{min-height:800px;padding:96px 0 22px;display:block}
+.single{min-height:800px;padding:96px 0 22px;display:block;scroll-margin-top:56px}
 .single-bg img{height:112%;object-position:center top}
 .single::after{height:90px}
 .single-in{width:calc(100% - 40px)}
