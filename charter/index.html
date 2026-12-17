@@ -161,11 +161,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .dots{display:flex;gap:6px}
 .dots span{width:16px;height:2px;background:#DDCDAF;transition:.2s}
 .dots span.on{background:var(--gold);width:24px}
-.panel-2in{margin-top:26px;padding:34px 30px;text-align:center;border:1px solid var(--line);background:var(--paper)}
+.panel-2in{max-width:600px;margin:22px auto 0;padding:26px 26px 24px;text-align:center;border:1px solid var(--line);background:var(--paper)}
 .panel-2in .t1{font-size:20px;font-weight:800;letter-spacing:-.03em;color:#2A2118}
 .panel-2in .t2{margin-top:8px;font-size:16.5px;line-height:1.7;color:var(--body)}
-.panel-2in .dates{margin-top:20px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;font-size:15px;font-weight:700;color:#6A5840}
-.panel-2in .dates span{padding-bottom:3px;border-bottom:1px solid var(--line)}
+.panel-2in .dates{margin-top:18px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.panel-2in .dates span{display:block;font-size:14.5px;font-weight:800;color:#4A4135;line-height:1.4}
+.panel-2in .dates span em{display:block;font-size:12.5px;font-weight:600;color:#8F8577}
 
 /* ---------- early bird ---------- */
 .eb{max-width:640px;margin:24px auto 0;padding:34px 36px 30px;text-align:center;background:var(--paper);border:1px solid var(--gold-lt);position:relative}
@@ -412,7 +413,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <div class="panel-2in">
         <p class="t1">10월 8일(금) 부산 출항 · 10월 13일(수) 부산 하선</p>
         <p class="t2">2항차의 기항지와 상세 일정은 예약 상담 시 안내드립니다.</p>
-        <p class="dates"><span>10. 8</span><span>10. 9</span><span>10. 10</span><span>10. 11</span><span>10. 12</span><span>10. 13</span></p>
+        <p class="dates"><span>10. 8<em>금</em></span><span>10. 9<em>토</em></span><span>10. 10<em>일</em></span><span>10. 11<em>월</em></span><span>10. 12<em>화</em></span><span>10. 13<em>수</em></span></p>
       </div>
     </div>
   </div>
