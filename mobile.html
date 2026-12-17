@@ -28,11 +28,11 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
 ul,ol{padding:0;list-style:none}
 dd{margin:0}
 em,i{font-style:normal}
-.wrap{width:min(1160px,calc(100% - 72px));margin:0 auto}
+.wrap{width:min(800px,calc(100% - 72px));margin:0 auto}
 
 /* ---------- header ---------- */
 .site-head{position:absolute;top:0;left:0;right:0;z-index:90}
-.head-in{width:min(1240px,calc(100% - 72px));height:92px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.head-in{width:min(800px,calc(100% - 72px));height:92px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
 .head-logo img{height:31px;width:auto}
 .head-tag{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.24em;color:#0B5E70;white-space:nowrap}
 .head-tag::after{content:"";width:26px;height:1.5px;background:#0B5E70}
@@ -52,7 +52,7 @@ em,i{font-style:normal}
  color:transparent;-webkit-text-stroke:1.4px rgba(255,255,255,.6);opacity:.55;pointer-events:none;user-select:none}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:190px;z-index:-1;
  background:linear-gradient(180deg,rgba(255,255,255,0),#fff 94%)}
-.hero-in{position:relative;z-index:2;width:min(1000px,calc(100% - 72px));margin:0 auto;text-align:center;padding:150px 0 170px}
+.hero-in{position:relative;z-index:2;width:min(800px,calc(100% - 72px));margin:0 auto;text-align:center;padding:150px 0 170px}
 .hero-eyebrow{font-family:"Montserrat","Pretendard",sans-serif;font-size:clamp(15px,1.25vw,18px);font-weight:800;letter-spacing:.22em;color:#0B6470;text-shadow:0 1px 12px rgba(255,255,255,.7)}
 .hero-title{margin-top:26px;display:flex;flex-direction:column;align-items:center;color:#073B46}
 .hero-title .l1,.hero-title .l2,.hero-title .l3{font-family:"Pretendard","Pretendard Variable",sans-serif;letter-spacing:-.05em}
@@ -81,7 +81,7 @@ em,i{font-style:normal}
 .gnav{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
  border-bottom:1px solid #DFF0F5;transition:box-shadow .25s}
 .gnav.stuck{box-shadow:0 20px 42px -36px rgba(8,72,92,.5)}
-.gnav-in{width:min(1000px,calc(100% - 72px));height:70px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:4px}
+.gnav-in{width:min(800px,calc(100% - 72px));height:70px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:4px}
 .gnav a{position:relative;display:inline-flex;align-items:center;gap:9px;padding:11px 20px;font-size:16px;font-weight:800;color:#5D7E8D;white-space:nowrap;transition:.2s}
 .gnav a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);opacity:.42;transition:.2s}
 .gnav a:hover{color:#062632}
@@ -100,7 +100,7 @@ em,i{font-style:normal}
 .single-veil{position:absolute;inset:0;z-index:-2;background:
  linear-gradient(180deg,#fff 0%,rgba(255,255,255,.97) 6%,rgba(255,255,255,.86) 16%,rgba(255,255,255,.46) 30%,rgba(255,255,255,.06) 46%,rgba(6,42,52,.10) 70%,rgba(6,42,52,.26) 100%),
  radial-gradient(58% 42% at 50% 26%,rgba(255,255,255,.72) 0%,rgba(255,255,255,0) 74%)}
-.single-in{position:relative;z-index:2;width:min(1000px,calc(100% - 72px));margin:0 auto;text-align:center}
+.single-in{position:relative;z-index:2;width:min(800px,calc(100% - 72px));margin:0 auto;text-align:center}
 .s-eyebrow{font-size:15px;font-weight:800;letter-spacing:.2em;color:#0A7A90}
 .s-name{margin-top:10px;font-size:clamp(56px,6.4vw,92px);font-weight:900;letter-spacing:-.06em;line-height:1.04;color:#05242E;
  text-shadow:0 2px 26px rgba(255,255,255,.9)}
@@ -218,9 +218,9 @@ em,i{font-style:normal}
 
 /* ---------- horizontal cards ---------- */
 .hcards{margin-top:24px;display:grid;gap:22px}
-.hcard{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;
+.hcard{display:grid;grid-template-columns:1fr;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;
  box-shadow:0 36px 66px -62px rgba(6,60,78,.55);align-items:stretch}
-.himg{position:relative;margin:0;overflow:hidden;background:#DFF1F6;min-height:350px}
+.himg{position:relative;margin:0;overflow:hidden;background:#DFF1F6;height:260px;min-height:0}
 .himg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hbody{display:flex;flex-direction:column;padding:28px 34px 26px}
 .hbody .vlead{color:#2B5B6A;font-size:18px;margin-top:14px}
