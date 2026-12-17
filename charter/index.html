@@ -3,472 +3,613 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2027 모두투어 단독 한중일 크루즈 · 모두의 크루즈</title>
-<meta name="description" content="2027년 5월 17일과 10월 8일, 부산 출도착 5박 6일 아도라 메디테라니아호. 2027 모두투어 단독 한중일 크루즈 모두의 크루즈.">
-<meta name="theme-color" content="#E7F8FC">
+<title>2027 모두의 크루즈 · 모두투어 단독 전세 크루즈</title>
+<meta name="description" content="2027년 5월 17일과 10월 8일, 부산 출도착 5박 6일. 아도라 메디테라니아호를 모두투어가 통째로 빌려 떠나는 2027 모두의 크루즈. 객실 안내와 조기예약 혜택까지.">
+<meta name="theme-color" content="#062A36">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@500;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@500;700;900&display=swap">
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 :root{
- --ink:#082B38;--ink2:#123F50;--body:#3F6576;--mute:#6C8C9B;
- --aqua:#27BFD6;--aqua-deep:#0A8EA8;--aqua-dark:#0A6B80;
- --sky:#DDF3FA;--sky2:#EEF9FD;--line:#D7EDF4;--gold:#D8B36A;
+ --ink:#06232E;--ink2:#0B3A49;--body:#3A6070;--mute:#678492;
+ --aqua:#1FB6CE;--aqua-deep:#0A8CA6;--aqua-dark:#0A6B80;--aqua-pale:#D9F3F9;
+ --line:#D9EDF3;--line2:#E8F4F8;--sky:#EDF9FC;--sky2:#F6FCFE;
+ --sun:#E9A05E;--sun-deep:#C2703C;--sand:#FDF2E6;--sand-line:#F3DEC6;
 }
 body{margin:0;background:#fff;color:var(--ink);
  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Malgun Gothic",sans-serif;
- font-size:17px;line-height:1.75;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;
+ font-size:18.5px;line-height:1.8;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;
  -webkit-font-smoothing:antialiased}
-img,video{display:block;max-width:100%}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,figcaption{margin:0}
 ul,ol{padding:0;list-style:none}
 dd{margin:0}
 em,i{font-style:normal}
-.wrap{width:min(800px,calc(100% - 56px));margin:0 auto}
+.wrap{width:min(800px,calc(100% - 64px));margin:0 auto}
+.serif{font-family:"Gowun Batang","Noto Serif KR",serif}
 
-/* header */
+/* ---------- header ---------- */
 .site-head{position:absolute;top:0;left:0;right:0;z-index:90}
-.head-in{width:min(1200px,calc(100% - 56px));height:88px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
-.head-tag{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:800;letter-spacing:.22em;color:#0B5E70}
-.head-tag::before{content:"";width:26px;height:1.5px;background:#0B5E70}
-.head-right{display:flex;align-items:center;gap:18px;margin-left:auto}
-.head-pc{font-size:13.5px;font-weight:800;color:#0A6B80;border-bottom:1px solid rgba(10,107,128,.35);padding-bottom:2px}
-.head-logo img{height:30px;width:auto}
+.head-in{width:min(800px,calc(100% - 64px));height:96px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.head-tag{font-size:14.5px;font-weight:800;letter-spacing:.24em;color:rgba(255,255,255,.92);text-shadow:0 1px 10px rgba(0,25,38,.4)}
+.head-logo{display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.94);
+ box-shadow:0 8px 24px -14px rgba(0,30,44,.5)}
+.head-logo img{height:26px;width:auto}
 
-/* hero */
-.hero{position:relative;min-height:max(780px,100vh);display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden;background:#DDF4FA;isolation:isolate}
-.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;z-index:-4;transform:scale(1.12);filter:saturate(1.18) contrast(1.06)}
-.hero-wash{position:absolute;inset:0;z-index:-3;background:
- linear-gradient(180deg,rgba(255,255,255,.92) 0%,rgba(226,248,253,.64) 16%,rgba(112,219,236,.30) 42%,rgba(186,240,249,.50) 68%,rgba(255,255,255,.95) 92%,#fff 100%),
- radial-gradient(64% 54% at 50% 44%,rgba(255,255,255,.28) 0%,rgba(255,255,255,0) 72%)}
-.hero-tint{position:absolute;inset:0;z-index:-3;pointer-events:none;
- background:linear-gradient(180deg,rgba(214,246,252,.50) 0%,rgba(104,208,230,.30) 44%,rgba(180,238,248,.42) 100%)}
-.hero-glow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:-2;width:min(1220px,108%);height:660px;pointer-events:none;
- background:radial-gradient(44% 46% at 50% 50%,rgba(255,255,255,.82) 0%,rgba(255,255,255,.62) 44%,rgba(255,255,255,.16) 68%,rgba(255,255,255,0) 80%)}
-.hero-art{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);z-index:-1;
- font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:700;
- font-size:clamp(120px,14vw,240px);line-height:1;letter-spacing:-.03em;white-space:nowrap;
- color:transparent;-webkit-text-stroke:1.4px rgba(255,255,255,.62);opacity:.6;pointer-events:none;user-select:none}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:180px;z-index:-1;
- background:linear-gradient(180deg,rgba(255,255,255,0),#fff 92%)}
-.hero-in{position:relative;z-index:2;width:min(920px,calc(100% - 56px));margin:0 auto;text-align:center;padding:150px 0 160px}
-.hero-eyebrow{font-size:15px;font-weight:800;letter-spacing:.32em;color:#0A6B80}
-.hero-title{margin-top:24px;display:flex;flex-direction:column;align-items:center}
-.hero-title .l1{font-size:clamp(26px,2.3vw,34px);font-weight:800;letter-spacing:-.02em;color:#134253}
-.hero-title .l1,.hero-title .l2{text-shadow:0 2px 18px rgba(255,255,255,.92),0 1px 2px rgba(255,255,255,.9)}
-.hero-title .l2{margin-top:6px;font-size:clamp(46px,5vw,76px);font-weight:900;line-height:1.08;letter-spacing:-.05em;color:#062632}
-.hero-title .l3{margin-top:2px;padding-bottom:8px;font-family:"Noto Serif KR","Gowun Batang",serif;font-weight:900;
- font-size:clamp(52px,5.6vw,86px);line-height:1.2;letter-spacing:-.06em;
- background:linear-gradient(180deg,#3B8FE0 0%,#5FA9E8 44%,#8FC9F2 76%,#C4E6FC 100%);
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:max(760px,100vh);display:flex;flex-direction:column;justify-content:flex-end;
+ overflow:hidden;background:#062A36;isolation:isolate}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;z-index:-4;
+ transform:scale(1.04);filter:saturate(1.06) contrast(1.03)}
+.hero-veil{position:absolute;inset:0;z-index:-3;
+ background:linear-gradient(180deg,rgba(4,34,46,.66) 0%,rgba(4,34,46,.22) 22%,rgba(4,31,43,.52) 50%,rgba(3,26,36,.88) 82%,rgba(3,24,33,.97) 100%),
+ radial-gradient(70% 46% at 82% 24%,rgba(255,186,116,.28) 0%,rgba(255,186,116,0) 62%)}
+.hero-glow{position:absolute;left:0;right:0;bottom:-1px;height:280px;z-index:-2;
+ background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.06) 60%,rgba(255,255,255,.0) 100%)}
+.hero-scrim{position:absolute;inset:0;z-index:-3;pointer-events:none;
+ background:radial-gradient(66% 58% at 20% 56%,rgba(3,22,31,.80) 0%,rgba(3,22,31,.52) 46%,rgba(3,22,31,0) 78%)}
+.hero-in{position:relative;z-index:2;width:min(800px,calc(100% - 64px));margin:0 auto;padding:160px 0 40px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:15.5px;font-weight:800;letter-spacing:.1em;color:#CFF3FA}
+.hero-eyebrow::before{content:"";width:30px;height:2px;background:linear-gradient(90deg,#7FE2F0,rgba(127,226,240,.1))}
+.hero-title{margin-top:26px;display:flex;flex-direction:column;align-items:flex-start}
+.hero-title .l1{font-size:clamp(24px,2.1vw,30px);font-weight:700;letter-spacing:-.02em;color:rgba(255,255,255,.9);
+ text-shadow:0 2px 16px rgba(0,20,30,.45)}
+.hero-title .l2{margin-top:10px;font-size:clamp(62px,7vw,104px);font-weight:900;line-height:1.02;letter-spacing:-.065em;color:#fff;
+ text-shadow:0 6px 34px rgba(0,18,28,.5)}
+.hero-title .l3{margin-top:2px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;
+ font-size:clamp(46px,5.2vw,78px);line-height:1.24;letter-spacing:-.05em;
+ background:linear-gradient(180deg,#FFFFFF 0%,#E8FBFF 42%,#9EE6F3 78%,#63D3E6 100%);
  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
- transform:scaleX(.9);transform-origin:50% 50%;
- filter:drop-shadow(0 2px 8px rgba(255,255,255,.75))}
-.hero-sub{margin:30px auto 0;max-width:660px;text-shadow:0 1px 12px rgba(255,255,255,.9);font-size:19px;line-height:1.86;color:#1C4556;font-weight:500}
-.hero-cta{margin-top:38px;display:flex;justify-content:center;gap:44px;flex-wrap:wrap}
-.link-arrow{display:inline-flex;align-items:center;gap:10px;padding-bottom:6px;font-size:17.5px;font-weight:800;color:#08465A;
- border-bottom:1.5px solid rgba(8,70,90,.32);transition:.25s}
-.link-arrow i{font-size:19px;transition:transform .25s}
-.link-arrow:hover{color:#0A8EA8;border-color:#0A8EA8}
-.link-arrow:hover i{transform:translateX(5px)}
-.hero-regions{position:absolute;left:0;right:0;bottom:42px;z-index:3;display:flex;justify-content:center;align-items:center;gap:30px;
- font-size:15px;font-weight:700;letter-spacing:.1em;color:#2A5768}
-.hero-regions li{display:flex;align-items:center;gap:30px}
-.hero-regions li+li::before{content:"";width:5px;height:5px;border-radius:50%;background:#4CC4D8}
-.scroll-cue{position:absolute;right:32px;bottom:42px;z-index:3;display:flex;align-items:center;gap:10px;
- writing-mode:vertical-rl;font-size:11.5px;font-weight:800;letter-spacing:.3em;color:#2A5768}
-.scroll-cue::after{content:"";width:1px;height:46px;background:linear-gradient(#2A5768,rgba(42,87,104,0))}
+ transform:scaleX(.96);transform-origin:0 50%;filter:drop-shadow(0 4px 20px rgba(0,25,38,.45))}
+.hero-sub{margin-top:26px;max-width:640px;font-size:19px;line-height:1.85;font-weight:500;color:rgba(255,255,255,.92);
+ text-shadow:0 2px 14px rgba(0,20,30,.5)}
 
-/* sticky nav */
-.gnav{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
- border-bottom:1px solid #DCEFF5;transition:box-shadow .25s}
+/* ticket stubs — 단독 기획전 시그니처 */
+.tickets{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
+.ticket{position:relative;display:flex;flex-direction:column;gap:2px;padding:14px 26px;border-radius:14px;
+ background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:12px;height:12px;border-radius:50%;
+ background:#0A3341;transform:translateY(-50%)}
+.ticket::before{left:-7px}
+.ticket::after{right:-7px}
+.tk-cap{font-size:14px;font-weight:800;letter-spacing:.14em;color:#9BE3F0}
+.ticket b{font-size:24px;font-weight:900;letter-spacing:-.03em;color:#fff;line-height:1.3}
+.ticket b em{font-size:16px;font-weight:700;color:#BFEFF7;margin-left:6px}
+.ticket.wide{padding:14px 28px}
+.ticket.wide b{font-size:21px;font-weight:800;letter-spacing:-.02em}
+.hero-cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px}
+.btn-solid,.btn-line{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 32px;border-radius:999px;
+ font-size:18px;font-weight:800;letter-spacing:-.01em;transition:.22s}
+.btn-solid{background:#fff;color:#083444;box-shadow:0 16px 36px -22px rgba(0,0,0,.6)}
+.btn-solid:hover{background:#EAFBFF;transform:translateY(-2px)}
+.btn-line{border:1.6px solid rgba(255,255,255,.6);color:#fff}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+.route{position:relative;z-index:2;width:min(800px,calc(100% - 64px));margin:0 auto;padding:0 0 54px;
+ display:flex;align-items:center;gap:0}.route li{position:relative;flex:1;padding-top:26px;font-size:15.5px;font-weight:700;color:rgba(255,255,255,.82);white-space:nowrap}
+.route li:first-child{text-align:left}
+.route li:last-child{text-align:right}
+.route li:nth-child(3){text-align:center}
+.route li:nth-child(2){text-align:center}
+.route li::before{content:"";position:absolute;left:0;right:0;top:12px;height:1.5px;background:rgba(255,255,255,.34)}
+.route li::after{content:"";position:absolute;top:6px;width:13px;height:13px;border-radius:50%;background:#0A3341;
+ border:2px solid #7FE2F0;box-shadow:0 0 0 4px rgba(127,226,240,.16)}
+.route li:first-child::after{left:0}
+.route li:nth-child(2)::after{left:calc(50% - 6px)}
+.route li:nth-child(3)::after{left:calc(50% - 6px)}
+.route li:last-child::after{right:0}
+/* route strip below hero */
+.routebar{position:relative;background:#071F2A;padding:22px 0 24px}
+.routebar .route{padding:0}
+
+/* ---------- sticky nav ---------- */
+.gnav{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+ border-bottom:1px solid var(--line)}
 .gnav.stuck{box-shadow:0 18px 40px -34px rgba(8,72,92,.45)}
-.gnav-in{width:min(1000px,calc(100% - 56px));height:72px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:2px}
-.gnav a{position:relative;padding:10px 17px;font-size:16.5px;font-weight:800;color:#5C7D8C;white-space:nowrap;transition:.2s}
-.gnav a:hover{color:#062632}
-.gnav a.on{color:#062632}
-.gnav a.on::after{content:"";position:absolute;left:17px;right:17px;bottom:0;height:2px;background:linear-gradient(90deg,#22B5CF,#7FDFEC)}
-.gnav a.gnav-cta{margin-left:auto;color:#0A6B80;font-size:15px;padding-right:2px}
-.gnav a.gnav-cta::before{content:"";width:7px;height:7px;border-radius:50%;background:#27BFD6;display:inline-block;margin-right:9px;vertical-align:2px;box-shadow:0 0 0 4px rgba(39,191,214,.16)}
-.gnav a.gnav-cta::after{content:"→";margin-left:8px}
+.gnav-in{width:min(1000px,calc(100% - 64px));height:74px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:2px}
+.gnav a{position:relative;padding:10px 16px;font-size:17px;font-weight:800;color:#57798A;white-space:nowrap;transition:.2s}
+.gnav a:hover,.gnav a.on{color:#06232E}
+.gnav a.on::after{content:"";position:absolute;left:16px;right:16px;bottom:0;height:2.5px;border-radius:2px;
+ background:linear-gradient(90deg,#1FB6CE,#7FE2F0)}
 
-/* section heading */
-.region{position:relative;padding:114px 0 118px;overflow:hidden;scroll-margin-top:86px}
-.region.alt{background:linear-gradient(180deg,#F1FAFD 0%,#F7FCFE 52%,#fff 100%)}
-.sec-head{position:relative;text-align:center;margin-bottom:60px;z-index:2}
-.ghost-en{position:absolute;left:50%;top:-26px;transform:translateX(-50%);z-index:-1;white-space:nowrap;pointer-events:none;user-select:none;
- font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:700;font-size:132px;line-height:1;letter-spacing:.02em;
- color:transparent;-webkit-text-stroke:1.2px rgba(120,210,229,.16)}
-.eyebrow{font-size:14.5px;font-weight:800;letter-spacing:.3em;color:#0A8EA8}
-.region-name{position:relative;margin-top:8px;font-size:clamp(64px,7vw,90px);font-weight:900;letter-spacing:-.07em;line-height:1.05;color:#062632}
-.region-lead{margin-top:12px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:30px;letter-spacing:-.06em;color:#0E4C60;transform:scaleX(.93)}
-.region-sub{margin-top:10px;font-size:17px;font-weight:500;color:#54788A}
-.sec-rule{width:46px;height:2px;margin:24px auto 0;background:linear-gradient(90deg,#22B5CF,#9BE6F1)}
-.serif-em b,.region-lead b,.charter-tag b,.special-title b,.cabins-title b,.csec-title b,.closing h2 b,.cta-panel h2 b,.genting-lead b{font-weight:700;color:#0A7E97}
+/* ---------- shared section ---------- */
+.csec{position:relative;padding:112px 0 116px;scroll-margin-top:88px}
+.csec.alt{background:linear-gradient(180deg,var(--sky2) 0%,#FBFEFF 60%,#fff 100%)}
+.csec.dark{background:linear-gradient(180deg,#062A36 0%,#0A3C4B 58%,#062A36 100%);color:#fff}
+.sec-head{text-align:center;margin-bottom:52px}
+.eyebrow{font-size:15px;font-weight:800;letter-spacing:.24em;color:var(--aqua-deep)}
+.csec.dark .eyebrow{color:#7FE2F0}
+.sec-title{margin-top:12px;font-size:clamp(32px,3.4vw,44px);font-weight:900;line-height:1.32;letter-spacing:-.06em;
+ color:#06232E;transform:scaleX(.96);transform-origin:50% 50%}
+.sec-title b{font-weight:900;color:#0A7E97}
+.csec.dark .sec-title,.csec.dark .sec-title b{color:#fff}
+.sec-lead{margin-top:14px;font-family:"Gowun Batang","Noto Serif KR",serif;font-size:26px;line-height:1.62;
+ letter-spacing:-.045em;color:#0D4657;transform:scaleX(.97);transform-origin:50% 50%}
+.sec-sub{margin-top:12px;font-size:17.5px;font-weight:500;line-height:1.75;color:var(--body)}
+.sec-sub b{font-weight:800;color:#0A6B80}
 
-/* cruise cards */
-.cruise{position:relative;background:#fff;border:1px solid #DBEDF4;border-radius:30px;overflow:hidden;
- box-shadow:0 38px 74px -56px rgba(7,70,90,.42)}
-.cruise + .cruise{margin-top:34px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
-.grid2 .cruise{margin-top:0;height:100%;display:flex;flex-direction:column}
-.media{position:relative;margin:0;overflow:hidden;background:#CFEFF6}
-.cruise.wide .media{display:grid;grid-template-columns:1.74fr 1fr;gap:2px;height:432px}
-.cruise.wide .media.single{grid-template-columns:1fr}
-.cruise.half .media{aspect-ratio:16/10}
-.pane{position:relative;overflow:hidden}
-.pane img,.pane video{width:100%;height:100%;object-fit:cover}
-.pane::after{content:"";position:absolute;inset:0;pointer-events:none;
- background:linear-gradient(180deg,rgba(4,44,58,0) 56%,rgba(4,44,58,.46) 100%)}
-.cruise.half .media::after{content:"";position:absolute;inset:0;pointer-events:none;
- background:linear-gradient(180deg,rgba(4,44,58,0) 56%,rgba(4,44,58,.46) 100%)}
-.media-cap{position:absolute;left:26px;bottom:20px;z-index:2;display:flex;align-items:baseline;gap:12px;color:#fff;
- text-shadow:0 2px 10px rgba(0,20,32,.5),0 1px 2px rgba(0,20,32,.45)}
-.media-cap b{font-size:16px;font-weight:800;letter-spacing:.02em}
-.media-cap span{font-size:14.5px;font-weight:700;opacity:.92}
-.cruise.half .media-cap{left:20px;bottom:16px}
-.cruise.half .media-cap b{font-size:15px}
-.cruise-body{padding:34px 38px 32px}
-.cruise.half .cruise-body{padding:26px 26px 24px;display:flex;flex-direction:column;flex:1}
-.ship{font-size:15px;font-weight:800;letter-spacing:.05em;color:#0A8EA8}
-.cruise-title{margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;
- font-size:32px;font-weight:900;letter-spacing:-.04em;line-height:1.26;color:#062632}
-.cruise.half .cruise-title{font-size:23px;gap:7px 10px}
-.cruise-title .days{font-weight:800;color:#12495B}
-.code{display:inline-flex;align-items:center;font-size:.6em;font-weight:900;letter-spacing:.045em;line-height:1.2;white-space:nowrap;
- color:#0A6B80;background:#DDF4FA;border:1px solid #9FDDEB;border-radius:8px;padding:5px 12px}
-.code.soft{font-size:.52em;letter-spacing:.02em;color:#335F70;background:#EDF8FB;border-color:#CBE9F0}
-.cruise.half .code{font-size:.68em;padding:4px 10px}
-.cruise-sub{margin-top:10px;font-size:16.5px;font-weight:500;color:#4C7183}
-.cruise.half .cruise-sub{font-size:15px}
-.cruise-lead{margin-top:6px;font-family:"Gowun Batang","Noto Serif KR",serif;font-size:20px;font-weight:400;color:#0E4C60;letter-spacing:-.05em}
-.cruise.half .cruise-lead{font-size:16.5px}
-.cruise-cols{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.cruise.half .cruise-cols{grid-template-columns:1fr;gap:18px;margin-top:20px}
-.col-label{margin-bottom:10px;font-size:13.5px;font-weight:800;letter-spacing:.16em;color:#0A8EA8}
-.pts li{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-top:1px solid #E3F1F6}
-.pts li:last-child{border-bottom:1px solid #E3F1F6}
-.pts b{font-size:17px;font-weight:800;line-height:1.45;color:#0B3342}
-.pts span{font-size:15px;line-height:1.55;color:#587C8D}
-.cruise.half .pts li{padding:9px 0}
-.cruise.half .pts b{font-size:15.5px}
-.cruise.half .pts span{font-size:14px}
-.route-text{font-size:15.5px;font-weight:600;line-height:1.72;color:#274F62}
-.cruise.half .route-text{font-size:14.5px}
-.specs{margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
-.specs div{padding-top:8px;border-top:1px solid #E3F1F6}
-.specs dt{font-size:13px;font-weight:700;color:#6D8C9B}
-.specs dd{margin-top:1px;font-size:17px;font-weight:800;color:#0B3342}
-.cruise.half .specs dd{font-size:15px}
-.specs-label{margin-top:22px}
-.cruise.half .specs-label{margin-top:14px}
-.cruise-foot{margin-top:26px;padding-top:22px;border-top:1.5px solid #D6ECF3;display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px 22px}
-.cruise.half .cruise-foot{margin-top:auto;padding-top:20px;gap:10px 14px}
-.price{display:flex;flex-direction:column}
-.price-cap{font-size:13px;font-weight:700;color:#6D8C9B}
-.price b{font-size:34px;font-weight:900;letter-spacing:-.03em;line-height:1.12;color:#062632}
-.price small{font-size:.56em;font-weight:800;margin-left:2px}
-.cruise.half .price b{font-size:26px}
-.price2{display:block;margin-top:7px;padding-top:7px;border-top:1px dashed #CFE3EC;font-size:13px;font-weight:600;color:#587C8D}
-.price2 b{font-size:15px;font-weight:900;color:#0B3342;margin-left:6px}
-.dep{font-size:14px;font-weight:600;color:#54788A}
-.go{margin-left:auto;display:inline-flex;align-items:center;gap:8px;padding-bottom:4px;font-size:16.5px;font-weight:800;color:#0A6B80;
- border-bottom:1.5px solid #7FD5E4;white-space:nowrap;transition:.2s}
-.go i{transition:transform .2s}
-.go:hover{color:#064A5E;border-color:#0A8EA8}
-.go:hover i{transform:translateX(4px)}
+/* ---------- intro ---------- */
+.intro-grid{display:grid;grid-template-columns:1fr 1.18fr;gap:44px;align-items:center}
+.intro-photo{position:relative;margin:0;border-radius:26px;overflow:hidden;background:#DCEFF4;
+ box-shadow:0 44px 78px -56px rgba(6,70,92,.55)}
+.intro-photo img{width:100%;height:500px;object-fit:cover;object-position:center 56%}
+.intro-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,44,58,0) 58%,rgba(4,44,58,.5) 100%)}
+.intro-photo figcaption{position:absolute;left:22px;bottom:18px;z-index:2;font-size:15.5px;font-weight:800;color:#fff;
+ text-shadow:0 2px 12px rgba(0,25,40,.6)}
+.intro-text .sec-title{text-align:left;transform:none}
+.intro-text .lead{margin-top:18px;font-family:"Gowun Batang","Noto Serif KR",serif;font-size:25px;line-height:1.6;
+ letter-spacing:-.045em;color:#0C5E73}
+.para{margin-top:18px;font-size:18px;line-height:1.9;color:#33586A}
+.para b{font-weight:800;color:#0B3A49}
 
-/* charter section */
-.charter{position:relative;padding:116px 0 122px;overflow:hidden;scroll-margin-top:86px;
- background:linear-gradient(180deg,#F1FAFD 0%,#E7F7FB 44%,#fff 100%)}
-.charter::before{content:"";position:absolute;right:-220px;top:-220px;width:860px;height:860px;border-radius:50%;pointer-events:none;
- background:radial-gradient(circle,rgba(244,224,170,.62) 0%,rgba(244,224,170,0) 64%)}
-.charter::after{content:"";position:absolute;left:-260px;top:380px;width:680px;height:680px;border-radius:50%;pointer-events:none;
- background:radial-gradient(circle,rgba(127,223,238,.35) 0%,rgba(127,223,238,0) 66%)}
-.charter .wrap{position:relative;z-index:2}
-.charter-head{text-align:center}
-.charter-eyebrow{font-size:18px;font-weight:800;letter-spacing:.04em;color:#0A6F86}
-.charter-name{margin-top:4px;font-size:clamp(64px,6.6vw,90px);font-weight:900;letter-spacing:-.07em;line-height:1.05;color:#062632;transform:scaleX(.96);transform-origin:50% 50%}
-.charter-tag{margin-top:16px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:31px;line-height:1.5;
- letter-spacing:-.06em;color:#0E4C60;transform:scaleX(.93)}
-.charter-visual{position:relative;margin:44px 0 0;border-radius:30px;overflow:hidden;background:#E9F7FA;
- box-shadow:0 46px 86px -56px rgba(6,70,92,.55)}
-.charter-visual img{width:100%;height:470px;object-fit:cover;object-position:center 60%}
-.charter-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 48%,rgba(4,50,64,.42) 100%)}
-.charter-visual figcaption{position:absolute;left:30px;bottom:24px;z-index:2;color:#fff;font-size:16px;font-weight:800;letter-spacing:.02em;
- text-shadow:0 2px 14px rgba(0,25,40,.55)}
-.charter-info{margin:42px auto 0;text-align:center;font-size:19.5px;font-weight:600;line-height:1.95;color:#143F50}
-.charter-actions{margin-top:30px;display:flex;justify-content:center}
-.link-pin{display:inline-flex;align-items:center;gap:11px;padding:0 4px 9px;font-size:19px;font-weight:800;color:#08566B;
- border-bottom:2px solid #58C8DB;transition:.25s}
-.link-pin::before{content:"";width:9px;height:9px;border-radius:50%;background:#27BFD6;box-shadow:0 0 0 5px rgba(39,191,214,.2)}
-.link-pin i{font-size:21px;transition:transform .25s}
-.link-pin:hover{color:#0A8EA8;border-color:#0A8EA8}
-.link-pin:hover i{transform:translateX(5px)}
+/* ---------- why ---------- */
+.reasons{margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:0 52px}
+.reasons li{display:grid;grid-template-columns:66px 1fr;align-items:start;padding:26px 0;border-top:1px solid #CFE9F1}
+.reasons li:nth-last-child(-n+2){border-bottom:1px solid #CFE9F1}
+.reasons .num{font-family:"Gowun Batang",serif;font-size:26px;font-weight:700;line-height:1.2;color:var(--aqua)}
+.reasons b{display:block;font-size:21px;font-weight:900;line-height:1.42;letter-spacing:-.03em;color:#0B3342}
+.reasons span{display:block;margin-top:3px;font-size:16.5px;line-height:1.6;color:#4E7181}
 
-.ship-intro{margin-top:88px;text-align:center}
-.ship-kicker{font-size:13.5px;font-weight:800;letter-spacing:.3em;color:#0A8EA8}
-.ship-name{margin-top:8px;font-size:40px;font-weight:900;letter-spacing:-.045em;color:#062632}
-.ship-desc{margin-top:14px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:20px;line-height:1.82;letter-spacing:-.02em;color:#1B4A5B}
-.ship-specs{margin-top:38px;display:grid;grid-template-columns:repeat(5,1fr);border-top:1.5px solid #B9E4EE;border-bottom:1.5px solid #B9E4EE}
-.ship-specs div{padding:20px 6px;border-left:1px solid #D3ECF3}
+/* ---------- ship ---------- */
+.ship-specs{margin-top:6px;display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid #BFE7EF;border-bottom:2px solid #BFE7EF}
+.ship-specs div{padding:22px 6px;border-left:1px solid #DAEDF3;text-align:center}
 .ship-specs div:first-child{border-left:0}
-.ship-specs dt{font-size:13.5px;font-weight:700;color:#6D8C9B}
-.ship-specs dd{margin-top:4px;font-size:24px;font-weight:900;letter-spacing:-.03em;color:#062632}
+.ship-specs dt{font-size:15px;font-weight:700;color:var(--mute)}
+.ship-specs dd{margin-top:6px;font-size:27px;font-weight:900;letter-spacing:-.035em;color:#06232E;line-height:1.2}
+.gal{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gal figure{position:relative;margin:0;border-radius:22px;overflow:hidden;background:#D6EEF4}
+.gal figure.wide{grid-column:1 / -1}
+.gal img{width:100%;height:246px;object-fit:cover}
+.gal figure.wide img{height:360px}
+.gal figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,44,58,0) 60%,rgba(4,44,58,.52) 100%)}
+.gal figcaption{position:absolute;left:20px;bottom:16px;z-index:2;font-size:16px;font-weight:800;color:#fff;
+ text-shadow:0 2px 12px rgba(0,25,40,.6)}
+.life{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.life li{padding:28px 26px 30px;border-radius:22px;background:#fff;border:1px solid #D9EDF3;
+ box-shadow:0 34px 62px -56px rgba(7,70,90,.5)}
+.life .life-cap{display:inline-block;font-size:14px;font-weight:800;letter-spacing:.16em;color:var(--aqua-deep)}
+.life b{display:block;margin-top:6px;font-size:22px;font-weight:900;letter-spacing:-.035em;color:#06232E}
+.life p{margin-top:6px;font-size:16px;line-height:1.7;color:#4E7181}
 
-.special{margin-top:98px}
-.special-head{text-align:center}
-.special-title{margin-top:10px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:34px;letter-spacing:-.06em;color:#0B3B4C;transform:scaleX(.94)}
-.special-sub{margin-top:8px;font-size:17px;color:#54788A}
-.reasons{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 46px}
-.reasons li{display:grid;grid-template-columns:62px 1fr;align-items:start;padding:24px 0;border-top:1px solid #C8E8F0}
-.reasons li:nth-last-child(-n+2){border-bottom:1px solid #C8E8F0}
-.reasons .num{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:29px;line-height:1;color:#4AC3D7}
-.reasons b{display:block;font-size:19px;font-weight:800;line-height:1.45;color:#0B3342}
-.reasons span{font-size:15.5px;color:#587C8D}
+/* ---------- itinerary ---------- */
+.itin{margin-top:6px;border-top:2px solid #BFE7EF}
+.itin li{display:grid;grid-template-columns:132px 176px 1fr;align-items:center;gap:22px;padding:24px 10px;
+ border-bottom:1px solid #D9EDF3}
+.itin .d{font-size:20px;font-weight:900;letter-spacing:-.03em;color:var(--aqua-deep)}
+.itin .d em{display:block;font-size:14.5px;font-weight:700;color:var(--mute);letter-spacing:0}
+.itin .p{font-size:24px;font-weight:900;letter-spacing:-.035em;color:#06232E}
+.itin .p.sea{color:#5F8B9C}
+.itin .t{font-size:17px;line-height:1.6;color:#4E7181}
+.itin li.sea{background:linear-gradient(90deg,rgba(217,243,249,.5),rgba(217,243,249,0))}
+.itin-note{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px 26px;padding:22px 26px;border-radius:18px;
+ background:var(--sky);border:1px solid #D3EBF2;font-size:17px;font-weight:600;color:#2C5A6C}
+.itin-note b{font-weight:900;color:#0A6B80}
 
-.cabins{margin-top:98px}
-.cabins-head{text-align:center}
-.cabins-title{margin-top:10px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:34px;letter-spacing:-.06em;color:#0B3B4C;transform:scaleX(.94)}
-.cabin-grid{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid #B9E4EE;border-bottom:1.5px solid #B9E4EE}
-.cabin{padding:24px 18px 26px;border-left:1px solid #D3ECF3}
-.cabin:first-child{border-left:0}
-.cabin-name{display:block;font-size:20px;font-weight:900;letter-spacing:-.02em;color:#062632}
-.cabin-desc{display:block;margin-top:4px;min-height:44px;font-size:14px;color:#587C8D}
-.cabin-price{display:block;margin-top:10px;font-size:24px;font-weight:900;letter-spacing:-.03em;color:#0A6B80}
-.cabin-price small{font-size:.6em;font-weight:800;margin-left:2px}
-.cabin-note{margin-top:12px;text-align:right;font-size:13.5px;font-weight:600;color:#6D8C9B}
-.charter-more{margin-top:54px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 30px;
- border:1.5px solid #B9E4EE;border-radius:18px;background:rgba(255,255,255,.72);font-size:17px;font-weight:800;color:#084C60;transition:.25s}
-.charter-more:hover{border-color:#58C8DB;background:#fff;transform:translateY(-2px)}
-.charter-more i{font-size:22px;color:#0A8EA8}
+/* ---------- cabins ---------- */
+.cabin-grid{margin-top:6px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cabin{display:flex;flex-direction:column;background:#fff;border:1px solid #D9EDF3;border-radius:24px;overflow:hidden;
+ box-shadow:0 40px 70px -60px rgba(7,70,90,.5)}
+.cabin figure{position:relative;margin:0;background:#D6EEF4}
+.cabin img{width:100%;height:238px;object-fit:cover}
+.cabin figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,44,58,0) 64%,rgba(4,44,58,.34) 100%)}
+.cabin-body{padding:26px 28px 30px;display:flex;flex-direction:column;flex:1}
+.cabin-name{font-size:25px;font-weight:900;letter-spacing:-.04em;color:#06232E}
+.cabin-line{margin-top:6px;font-size:17px;line-height:1.6;color:#4E7181}
+.cabin-floor{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2);font-size:15.5px;line-height:1.65;color:#6B8794}
+.cabin-floor b{font-weight:800;color:#2C5A6C}
+.cabin-price{margin-top:auto;padding-top:18px;font-size:34px;font-weight:900;letter-spacing:-.04em;color:#0A6B80;line-height:1.15}
+.cabin-price small{font-size:.5em;font-weight:800;margin-left:3px;color:#54788A}
+.cabin-price span{display:block;font-size:15px;font-weight:700;color:var(--mute);letter-spacing:0;margin-bottom:4px}
+.suite-rate{margin-top:26px;border:1px solid #D9EDF3;border-radius:22px;overflow:hidden;background:#fff}
+.suite-rate table{width:100%;border-collapse:collapse}
+.suite-rate caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.suite-rate th,.suite-rate td{padding:20px 24px;text-align:left;border-bottom:1px solid var(--line2)}
+.suite-rate thead th{font-size:15px;font-weight:800;letter-spacing:.06em;color:#6B8794;background:var(--sky);border-bottom:1px solid #D3EBF2}
+.suite-rate tbody th{font-size:20px;font-weight:900;color:#06232E;letter-spacing:-.03em}
+.suite-rate tbody td{font-size:17px;color:#4E7181}
+.suite-rate .price-cell{font-size:24px;font-weight:900;color:#0A6B80;letter-spacing:-.03em;text-align:right;white-space:nowrap}
+.suite-rate .price-cell small{font-size:.56em;font-weight:800;margin-left:2px}
+.cabin-notes{margin-top:22px;font-size:16px;line-height:1.85;color:#6B8794}
+.cabin-notes li{padding-left:14px;position:relative}
+.cabin-notes li::before{content:"";position:absolute;left:0;top:12px;width:4px;height:4px;border-radius:50%;background:#A9CBD6}
 
-/* genting */
-.genting{margin-top:54px}
-.genting-head{text-align:center}
-.genting-name{margin-top:6px;font-size:44px;font-weight:900;letter-spacing:-.045em;color:#062632}
-.genting-lead{margin-top:12px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:27px;letter-spacing:-.06em;color:#0E4C60}
-.genting-sub{margin-top:10px;font-size:16.5px;font-weight:600;color:#3F6A7C}
-.gcollage{margin-top:30px;display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:205px 205px;gap:14px}
-.gcollage figure{position:relative;margin:0;border-radius:22px;overflow:hidden;background:#CFEFF6}
-.gcollage figure:first-child{grid-row:1 / span 2}
-.gcollage img{width:100%;height:100%;object-fit:cover}
-.gcollage figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,44,58,0) 58%,rgba(4,44,58,.5) 100%)}
-.gcollage figcaption{position:absolute;left:20px;bottom:16px;z-index:2;font-size:15px;font-weight:800;color:#fff;text-shadow:0 2px 12px rgba(0,25,40,.55)}
-.gtypes{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
-.gtype{display:flex;flex-direction:column;padding:30px 30px 28px;background:#fff;border:1px solid #DBEDF4;border-radius:26px;
- box-shadow:0 38px 74px -58px rgba(7,70,90,.42)}
-.gtype-top{display:flex;align-items:center;gap:12px}
-.gtype-label{font-size:13px;font-weight:800;letter-spacing:.2em;color:#0A8EA8}
-.gtype-name{font-size:30px;font-weight:900;letter-spacing:-.04em;line-height:1.15;color:#062632}
-.gtype-sub{margin-top:2px;font-size:15.5px;font-weight:800;color:#0A6B80}
-.gtype-code-row{margin-top:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.gtype-code{display:inline-flex;align-items:center;font-size:19px;font-weight:900;letter-spacing:.04em;line-height:1.2;color:#0A6B80;
- background:#DDF4FA;border:1px solid #9FDDEB;border-radius:8px;padding:6px 13px}
-.gtype .pts{margin-top:16px}
-.gtype .price{margin-top:14px}
-.gtype .price b{font-size:32px}
-.gtype .dep{margin-top:2px}
-.gtype-foot{margin-top:auto;padding-top:20px;border-top:1.5px solid #D6ECF3;display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.genting-specs{margin-top:22px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid #B9E4EE;border-bottom:1.5px solid #B9E4EE}
-.genting-specs div{padding:16px 8px;border-left:1px solid #D3ECF3}
-.genting-specs div:first-child{border-left:0}
-.genting-specs dt{font-size:13px;font-weight:700;color:#6D8C9B}
-.genting-specs dd{margin-top:2px;font-size:20px;font-weight:900;letter-spacing:-.02em;color:#062632}
+/* ---------- suite ---------- */
+.suite-band{position:relative;display:grid;grid-template-columns:1.12fr .88fr;border-radius:28px;overflow:hidden;background:#06232E;color:#fff;
+ box-shadow:0 50px 90px -70px rgba(0,20,30,.9)}
+.suite-band figure{margin:0;position:relative;min-height:420px;background:#0A3341}
+.suite-band figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.suite-band figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,35,46,.55) 0%,rgba(6,35,46,0) 42%)}
+.suite-band .sb-in{position:relative;z-index:2;padding:50px 44px 52px}
+.suite-band .eyebrow{color:#8FE6F2}
+.suite-band h3{margin-top:12px;font-size:clamp(28px,3vw,38px);font-weight:900;line-height:1.34;letter-spacing:-.055em}
+.suite-band h3 em{font-family:"Gowun Batang",serif;font-weight:400;color:#9BE9F6;letter-spacing:-.04em}
+.suite-band .sb-sub{margin-top:12px;font-size:17.5px;color:rgba(255,255,255,.86);line-height:1.7}
+.suite-band .sb-price{margin-top:22px;font-size:20px;font-weight:700;color:rgba(255,255,255,.9)}
+.suite-band .sb-price b{font-size:34px;font-weight:900;letter-spacing:-.04em;color:#fff}
+.suite-grid{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:0 46px}
+.suite-grid li{display:grid;grid-template-columns:54px 1fr;gap:6px;padding:20px 0;border-top:1px solid rgba(255,255,255,.2)}
+.suite-grid li:nth-last-child(-n+2){border-bottom:1px solid rgba(255,255,255,.2)}
+.suite-grid .num{font-family:"Gowun Batang",serif;font-weight:700;font-size:19px;color:#7FE2F0;line-height:1.5}
+.suite-grid b{display:block;font-size:18.5px;font-weight:900;letter-spacing:-.03em;line-height:1.45;color:#fff}
+.suite-grid span{font-size:15.5px;line-height:1.6;color:rgba(255,255,255,.74)}
 
-/* closing */
-.closing{padding:118px 0 128px;text-align:center;background:linear-gradient(180deg,#fff 0%,#EAF8FC 52%,#D6F1F9 100%)}
-.closing .eyebrow{color:#0A7E97}
-.closing h2{margin-top:12px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:40px;line-height:1.45;letter-spacing:-.06em;color:#083444;transform:scaleX(.94)}
-.closing p{margin-top:12px;font-size:17px;color:#4C7183}
-.closing-links{margin-top:30px;display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
+/* ---------- stage ---------- */
+.stage{position:relative;border-radius:28px;overflow:hidden;min-height:430px;display:flex;align-items:flex-end;background:#06232E}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.stage .st-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,26,36,.28) 0%,rgba(3,26,36,.66) 58%,rgba(3,26,36,.93) 100%)}
+.stage-in{position:relative;z-index:2;padding:44px 44px 42px;color:#fff}
+.stage .eyebrow{color:#8FE6F2}
+.stage h3{margin-top:10px;font-size:clamp(28px,3vw,40px);font-weight:900;letter-spacing:-.055em;line-height:1.3}
+.stage h3 em{font-family:"Gowun Batang",serif;font-weight:400;color:#9BE9F6}
+.stage p{margin-top:14px;max-width:600px;font-size:18px;line-height:1.8;color:rgba(255,255,255,.9)}
+.stage p b{font-weight:900;color:#C8F4FC}
+.stage-chips{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+.stage-chips li{padding:10px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.1);
+ font-size:15.5px;font-weight:800;color:#EAFBFF}
+.stage-note{margin-top:22px;font-size:15.5px;color:rgba(255,255,255,.7)}
 
-/* charter standalone page */
-.cpage-hero{position:relative;min-height:max(660px,84vh);display:flex;align-items:center;justify-content:center;overflow:hidden;background:#DDF4FA;isolation:isolate}
-.cpage-hero .hero-video{object-position:center 40%}
-.cpage-hero .hero-in{padding:150px 0 130px}
-.cpage-hero .hero-title .l3{font-size:clamp(60px,6.6vw,102px)}
-.csec{padding:98px 0 100px;position:relative;overflow:hidden}
-.csec.alt{background:linear-gradient(180deg,#F2FAFD 0%,#F7FCFE 55%,#fff 100%)}
-.csec-head{text-align:center;margin-bottom:46px}
-.csec-title{margin-top:10px;font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:38px;letter-spacing:-.06em;color:#0B3B4C;transform:scaleX(.94)}
-.csec-sub{margin-top:8px;font-size:17px;color:#54788A}
-.itin{margin-top:8px;border-top:1.5px solid #B9E4EE}
-.itin li{display:grid;grid-template-columns:120px 160px 1fr;align-items:center;gap:20px;padding:22px 8px;border-bottom:1px solid #D3ECF3}
-.itin .d{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:22px;color:#0A8EA8}
-.itin .p{font-size:21px;font-weight:900;letter-spacing:-.02em;color:#062632}
-.itin .p.sea{color:#5A8A9B}
-.itin .t{font-size:15.5px;color:#587C8D}
-.itin li.sea{background:linear-gradient(90deg,rgba(221,243,250,.45),rgba(221,243,250,0))}
-.cphoto-row{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.cphoto-row figure{margin:0;border-radius:22px;overflow:hidden;position:relative;background:#CFEFF6}
-.cphoto-row img{width:100%;height:320px;object-fit:cover}
-.cphoto-row figcaption{position:absolute;left:20px;bottom:14px;font-size:15px;font-weight:800;color:#fff;text-shadow:0 2px 12px rgba(0,25,40,.6)}
-.suite-box{margin-top:39px;display:grid;grid-template-columns:.92fr 1.08fr;gap:36px;align-items:center;background:#fff;border:1px solid #DBEDF4;border-radius:28px;padding:34px;
- box-shadow:0 38px 74px -58px rgba(7,70,90,.42)}
-.suite-box figure{margin:0;border-radius:20px;overflow:hidden;height:100%;min-height:300px;background:#CFEFF6}
-.suite-box figure img{width:100%;height:100%;object-fit:cover}
-.suite-list li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;padding:12px 0;border-top:1px solid #E3F1F6}
-.suite-list li:last-child{border-bottom:1px solid #E3F1F6}
-.suite-list .num{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:19px;color:#4AC3D7;line-height:1.5}
-.suite-list b{display:block;font-size:16.5px;font-weight:800;color:#0B3342;line-height:1.45}
-.suite-list span{font-size:14.5px;color:#587C8D}
-.care-grid{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.care{padding:26px 24px;background:#fff;border:1px solid #DBEDF4;border-radius:22px}
-.care b{display:block;font-size:18px;font-weight:900;color:#062632}
-.care span{display:block;margin-top:4px;font-size:14.5px;color:#587C8D}
-.cta-panel{margin-top:0;padding:74px 0 84px;text-align:center;background:linear-gradient(180deg,#fff,#D9F2FA)}
-.cta-panel h2{font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:400;font-size:36px;letter-spacing:-.06em;color:#083444;transform:scaleX(.94)}
-.cta-panel p{margin-top:10px;font-size:16.5px;color:#4C7183}
-.cta-panel .link-pin{margin-top:26px}
-.back-hub{margin-top:22px;display:inline-block;font-size:15px;font-weight:700;color:#4C7183;border-bottom:1px solid #B9E4EE;padding-bottom:3px}
+/* ---------- ports ---------- */
+.ports{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.port{position:relative;border-radius:26px;overflow:hidden;background:#0A3341;min-height:420px;display:flex;align-items:flex-end;
+ box-shadow:0 44px 76px -60px rgba(6,70,92,.6)}
+.port img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.port .pt-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,26,36,.12) 0%,rgba(3,26,36,.42) 38%,rgba(3,26,36,.8) 68%,rgba(3,26,36,.96) 100%)}
+.port .pt-in{position:relative;z-index:2;padding:32px 32px 30px;color:#fff}
+.port .pt-cap{font-size:14.5px;font-weight:800;letter-spacing:.16em;color:#9BE3F0}
+.port h3{margin-top:6px;font-size:31px;font-weight:900;letter-spacing:-.045em;text-shadow:0 2px 16px rgba(0,18,28,.6)}
+.port .pt-line{margin-top:4px;font-family:"Gowun Batang",serif;font-size:20px;letter-spacing:-.04em;color:#D6F5FB}
+.port p{margin-top:12px;font-size:16.5px;line-height:1.75;color:rgba(255,255,255,.88)}
 
-.hero-sub br.hb{display:block}
+/* ---------- benefit ---------- */
+.benefit{position:relative;border-radius:28px;padding:52px 54px 54px;background:var(--sand);border:1px solid var(--sand-line);overflow:hidden}
+.benefit::before{content:"";position:absolute;right:-160px;top:-160px;width:520px;height:520px;border-radius:50%;
+ background:radial-gradient(circle,rgba(233,160,94,.28) 0%,rgba(233,160,94,0) 66%)}
+.benefit .eyebrow{color:var(--sun-deep)}
+.benefit h3{margin-top:10px;font-size:clamp(30px,3.2vw,42px);font-weight:900;letter-spacing:-.06em;line-height:1.3;color:#4A2C17}
+.benefit h3 b{color:#C2571F}
+.benefit .bn-sub{margin-top:12px;font-size:17.5px;color:#7A5A3F;line-height:1.7}
+.bn-rows{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bn-rows li{padding:24px 24px 26px;border-radius:18px;background:rgba(255,255,255,.78);border:1px solid var(--sand-line)}
+.bn-rows .bn-cap{display:block;font-size:14.5px;font-weight:800;letter-spacing:.1em;color:var(--sun-deep)}
+.bn-rows b{display:block;margin-top:6px;font-size:23px;font-weight:900;letter-spacing:-.04em;color:#3E2612;line-height:1.35}
+.bn-rows span{display:block;margin-top:4px;font-size:15.5px;line-height:1.6;color:#7A5A3F}
+.io{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.io li{padding:20px 22px;border-radius:16px;background:#fff;border:1px solid var(--sand-line);font-size:16.5px;line-height:1.7;color:#5C4B3B}
+.io .io-cap{display:block;margin-bottom:4px;font-size:14.5px;font-weight:800;letter-spacing:.1em}
+.io .in .io-cap{color:#1F7F91}
+.io .out .io-cap{color:#B4602E}
+.io b{font-weight:900;color:#3E2612}
+.care{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.care li{padding:24px 24px;border-radius:18px;background:#fff;border:1px solid #D9EDF3}
+.care b{display:block;font-size:19px;font-weight:900;letter-spacing:-.03em;color:#06232E}
+.care span{display:block;margin-top:4px;font-size:15.5px;line-height:1.6;color:#4E7181}
+.disclaimer{margin-top:26px;font-size:15px;line-height:1.8;color:#8A6A4E}
+
+/* ---------- cta ---------- */
+.cta{padding:112px 0 120px;text-align:center;background:linear-gradient(180deg,#fff 0%,#EAF8FC 54%,#D6F1F9 100%)}
+.cta h2{font-size:clamp(30px,3.4vw,42px);font-weight:900;letter-spacing:-.06em;line-height:1.36;color:#06232E;transform:scaleX(.96)}
+.cta h2 b{font-family:"Gowun Batang",serif;font-weight:400;color:#0A7E97}
+.cta p{margin-top:14px;font-size:18px;color:#3A6070}
+.cta-links{margin-top:32px;display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.cta .btn-solid{background:#0A6B80;color:#fff}
+.cta .btn-solid:hover{background:#08566B;transform:translateY(-2px)}
+.cta .btn-line{border-color:#9FDDEB;color:#0A6B80}
+.cta .btn-line:hover{background:#fff;border-color:#1FB6CE}
+.back-hub{margin-top:26px;display:inline-block;font-size:16px;font-weight:700;color:#4C7183;border-bottom:1px solid #B9E4EE;padding-bottom:3px}
 </style>
 <script>if(location.search.indexOf("pc=1")<0&&window.innerWidth<760){location.replace("mobile.html");}</script>
 </head>
 <body>
 <header class="site-head">
   <div class="head-in">
-    <a class="head-tag" href="#top">2027 CRUISE COLLECTION</a>
-    <span class="head-right"><a class="head-logo" href="https://www.modetour.com" target="_blank" rel="noopener" aria-label="모두투어"><img src="../assets/2027/img/logo-color.png" alt="모두투어"></a></span>
+    <p class="head-tag">MODETOUR CHARTER 2027</p>
+    <a class="head-logo" href="https://www.modetour.com" target="_blank" rel="noopener" aria-label="모두투어"><img src="../assets/2027/img/logo-color.png" alt="모두투어"></a>
   </div>
 </header>
-<section class="hero cpage-hero" id="top">
-  <video class="hero-video" autoplay muted loop playsinline poster="../assets/2027/poster/hero.jpg" preload="auto">
-    <source src="../assets/2027/video/hero.mp4" type="video/mp4">
-  </video>
-  <div class="hero-tint" aria-hidden="true"></div>
-  <div class="hero-wash" aria-hidden="true"></div>
+
+<section class="hero" id="top">
+  <img class="hero-img" src="../assets/charter/hero.jpg" alt="노을 지는 바다를 항해하는 아도라 메디테라니아호">
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="hero-scrim" aria-hidden="true"></div>
   <div class="hero-glow" aria-hidden="true"></div>
-  <div class="hero-art" aria-hidden="true">CRUISE</div>
   <div class="hero-in">
-    <p class="hero-eyebrow">2027 모두투어 단독 한중일 크루즈</p>
+    <p class="hero-eyebrow">2027 모두투어 단독 크루즈 · 부산 출도착 5박 6일</p>
     <h1 class="hero-title">
-      <span class="l1">내 인생의 가장 <b>빛나는</b> 무대는,</span>
-      <span class="l3">바다 위에 있습니다</span>
+      <span class="l1">2027년 단 두 번, 부산에서</span>
+      <span class="l2">배 한 척이</span>
+      <span class="l3">우리의 무대가 됩니다</span>
     </h1>
-    <p class="hero-sub">모두의 크루즈 · 2027년 5월 17일과 10월 8일<br class="hb"> 부산 출도착 · 나가사키 · 상해 · 5박 6일 · 아도라 메디테라니아호</p>
+    <p class="hero-sub">5박 6일, 나가사키와 상해. 아도라 메디테라니아호를 모두투어가 통째로 빌려<br>우리끼리 떠나는 항해. 에녹 등 단독 선상 콘서트까지, 축제는 배 위에서 이어집니다.</p>
+    <div class="tickets">
+      <div class="ticket"><span class="tk-cap">1항차</span><b>2027. 5. 17<em>월</em></b></div>
+      <div class="ticket"><span class="tk-cap">2항차</span><b>2027. 10. 8<em>금</em></b></div>
+      <div class="ticket wide"><span class="tk-cap">승 · 하선</span><b>부산 출·도착 · 5박 6일</b></div>
+    </div>
     <div class="hero-cta">
-      <a class="link-arrow" href="https://www.modetour.com/promotion/1466" target="_blank" rel="noopener">자세히 보기 <i>→</i></a>
-      <a class="link-arrow" href="#itinerary">항해 일정 보기 <i>↓</i></a>
+      <a class="btn-solid" href="#cabin">객실과 요금 보기</a>
+      <a class="btn-line" href="#itinerary">항해 일정 보기</a>
     </div>
   </div>
 </section>
+
+<div class="routebar">
+  <ol class="route">
+    <li>부산 출항</li><li>나가사키</li><li>상해</li><li>부산 하선</li>
+  </ol>
+</div>
+
+<nav class="gnav" id="gnav" aria-label="모두의 크루즈 단독 기획전 바로가기">
+  <div class="gnav-in">
+    <a href="#intro" class="on">전세 크루즈</a>
+    <a href="#ship">선박</a>
+    <a href="#itinerary">일정</a>
+    <a href="#cabin">객실</a>
+    <a href="#suite">스위트</a>
+    <a href="#stage">무대</a>
+    <a href="#benefit">혜택</a>
+  </div>
+</nav>
+
 <section class="csec" id="intro">
   <div class="wrap">
-    <header class="csec-head" style="margin-bottom:34px">
-      <p class="eyebrow">2027 모두투어 단독 한중일 크루즈 · 모두의 크루즈 · 5박 6일</p>
-    </header>
-    <figure class="charter-visual" style="margin-top:0">
-      <img src="../assets/2027/img/adora-bride.jpg" alt="모두의 크루즈 갑판 위에서 바다를 마주한 신부">
-      <figcaption>2027. 5. 17 &amp; 10. 8 · 부산 출도착 · 5박 6일</figcaption>
-    </figure>
-    <div class="charter-info">
-      <p>2027년 5월 17일과 10월 8일<br>모두투어가 단독으로 선보이는 특별한 항해<br>오직 우리를 위한 무대, 5박 6일<br>부산 출도착 / 나가사키 · 상해 / 아도라 메디테라니아호</p>
-      <div class="charter-actions"><a class="link-pin" href="https://www.modetour.com/promotion/1466" target="_blank" rel="noopener">자세히 보기 <i>→</i></a></div>
+    <div class="intro-grid">
+      <figure class="intro-photo">
+        <img src="../assets/charter/deck.jpg" alt="아도라 메디테라니아호의 글라스 발코니 갑판">
+        <figcaption>아도라 메디테라니아호 · 선상 데크</figcaption>
+      </figure>
+      <div class="intro-text">
+        <p class="eyebrow">THE CHARTER</p>
+        <h2 class="sec-title">가까운 바다에서도,<br><b>프리미엄 크루즈</b>는 가능합니다</h2>
+        <p class="lead">내 인생의 가장 빛나는 무대는,<br>바다 위에 있습니다</p>
+        <p class="para">부산에서 배에 오르면, 그다음 일정은 육지가 아니라 <b>바다 위의 하루</b>입니다. 5박 6일 동안 짐은 한 번만 풀고, 눈을 뜨면 새로운 항구가 기다립니다. 나가사키의 운하와 상해의 야경 사이에서, 배 위에 잠들고 배 위에서 아침을 맞이합니다.</p>
+        <p class="para">아도라 메디테라니아호 한 척을 모두투어가 통째로 빌려 우리끼리 떠나는 항해. 언어 걱정 없이, 모두투어 전용 케어 서비스가 승선부터 하선까지 함께합니다.</p>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="csec alt" id="ship">
-  <div class="wrap">
-    <header class="csec-head" style="margin-bottom:0">
-      <p class="eyebrow">THE SHIP</p>
-      <h2 class="csec-title">거대한 바다 위의 호텔,<br><b>아도라 메디테라니아호</b></h2>
-      <p class="csec-sub">유럽풍 그랜드 아트리움과 대형 극장, 다채로운 레스토랑을 갖춘 프리미엄 선박.<br>언어 걱정 없이, 모두투어 전용 케어 서비스가 함께합니다.</p>
-      <dl class="ship-specs"><div><dt>총 톤수</dt><dd>85,619톤</dd></div><div><dt>승선 정원</dt><dd>2,680명</dd></div><div><dt>객실 수</dt><dd>1,057실</dd></div><div><dt>길이</dt><dd>293m</dd></div><div><dt>총 층수</dt><dd>12층</dd></div></dl>
-    </header>
-    <div class="cphoto-row">
-      <figure><img src="../assets/2027/img/adora-day.jpg" alt="푸른 바다를 항해하는 아도라 메디테라니아호" loading="lazy"><figcaption>아도라 메디테라니아호</figcaption></figure>
-      <figure><img src="../assets/2027/img/adora-sunset.jpg" alt="노을 진 바다 위 아도라 메디테라니아호" loading="lazy"><figcaption>노을 진 항해</figcaption></figure>
-      <figure><img src="../assets/2027/img/adora-suite.jpg" alt="아도라 메디테라니아호 그랜드 아트리움" loading="lazy"><figcaption>그랜드 아트리움</figcaption></figure>
-      <figure><img src="../assets/2027/img/adora-deck.jpg" alt="아도라 메디테라니아호의 노을 진 선상 데크" loading="lazy"><figcaption>선상 데크</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="csec" id="itinerary">
-  <div class="wrap">
-    <header class="csec-head">
-      <p class="eyebrow">ITINERARY · 5박 6일</p>
-      <h2 class="csec-title">가장 좋은 계절,<br>가장 아름다운 <b>두 도시</b>를 골랐습니다</h2>
-      <p class="csec-sub">2027년 5월 17일 · 10월 8일 부산 출도착</p>
-    </header>
-    <ol class="itin"><li class="port"><span class="d">5.17 월</span><span class="p port">부산</span><span class="t">설렘 가득한 승선, 항해의 시작</span></li><li class="port"><span class="d">5.18 화</span><span class="p port">나가사키</span><span class="t">항구 도시의 이국적 정취</span></li><li class="sea"><span class="d">5.19 수</span><span class="p sea">전일 해상</span><span class="t">바다 위에서 보내는 온전한 하루</span></li><li class="port"><span class="d">5.20 목</span><span class="p port">상해</span><span class="t">동양의 파리, 화려한 와이탄</span></li><li class="sea"><span class="d">5.21 금</span><span class="p sea">전일 해상</span><span class="t">선상 프로그램과 함께</span></li><li class="port"><span class="d">5.22 토</span><span class="p port">부산</span><span class="t">6일의 항해를 마치며 하선</span></li></ol>
   </div>
 </section>
 
 <section class="csec alt" id="why">
   <div class="wrap">
-    <header class="csec-head">
+    <header class="sec-head">
       <p class="eyebrow">WHY CHARTER</p>
-      <h2 class="csec-title">같은 배라도, <b>전세 크루즈</b>는 다릅니다</h2>
-      <p class="csec-sub">여섯 가지 이유로 확인하는 전세 크루즈의 특별함</p>
+      <h2 class="sec-title">같은 배라도, <b>전세 크루즈</b>는 다릅니다</h2>
+      <p class="sec-sub">여섯 가지 이유로 확인하는 전세 크루즈의 특별함</p>
     </header>
-    <ol class="reasons"><li><span class="num">01</span><div><b>부산 출도착</b><span>비행기 없이, 이동의 편리함</span></div></li><li><span class="num">02</span><div><b>37년의 여행 노하우</b><span>신뢰로 선택받아온 여행 전문 브랜드</span></div></li><li><span class="num">03</span><div><b>5월 · 10월 베스트 시즌</b><span>여행에 가장 좋은 계절만 골라</span></div></li><li><span class="num">04</span><div><b>대형 크루즈 선박</b><span>안전하고 편안한 시설</span></div></li><li><span class="num">05</span><div><b>편안한 기항지 투어</b><span>한국인 전문 인솔자 동행</span></div></li><li><span class="num">06</span><div><b>선상 위 무대</b><span>선상 라이브 공연 &amp; 테마파티</span></div></li></ol>
+    <ol class="reasons">
+      <li><span class="num">01</span><div><b>부산 출도착</b><span>비행기 없이, 이동의 편리함</span></div></li>
+      <li><span class="num">02</span><div><b>37년의 여행 노하우</b><span>신뢰로 선택받아온 여행 전문 브랜드</span></div></li>
+      <li><span class="num">03</span><div><b>5월 · 10월 베스트 시즌</b><span>여행에 가장 좋은 계절만 골라</span></div></li>
+      <li><span class="num">04</span><div><b>대형 크루즈 선박</b><span>안전하고 편안한 시설</span></div></li>
+      <li><span class="num">05</span><div><b>편안한 기항지 투어</b><span>한국인 전문 인솔자 동행</span></div></li>
+      <li><span class="num">06</span><div><b>선상 위 무대</b><span>선상 라이브 공연 &amp; 테마파티</span></div></li>
+    </ol>
   </div>
 </section>
 
-<section class="csec" id="suite">
+<section class="csec" id="ship">
   <div class="wrap">
-    <header class="csec-head">
-      <p class="eyebrow">HIGH-CLASS SUITE</p>
-      <h2 class="csec-title"><b>하이클래스 스위트</b>로 더 깊은 6일</h2>
-      <p class="csec-sub">약 150만 원 상당의 프리미엄 혜택을 추가 비용 없이 · 4,290,000원~</p>
+    <header class="sec-head">
+      <p class="eyebrow">THE SHIP</p>
+      <h2 class="sec-title">거대한 바다 위의 호텔,<br><b>아도라 메디테라니아호</b></h2>
+      <p class="sec-sub">유럽풍 그랜드 아트리움과 대형 극장, 다채로운 레스토랑을 갖춘 프리미엄 선박.<br>언어 걱정 없이, 모두투어 전용 케어 서비스가 함께합니다.</p>
+      <dl class="ship-specs">
+        <div><dt>총 톤수</dt><dd>85,619톤</dd></div>
+        <div><dt>승선 정원</dt><dd>2,680명</dd></div>
+        <div><dt>객실 수</dt><dd>1,057실</dd></div>
+        <div><dt>길이</dt><dd>293m</dd></div>
+        <div><dt>총 층수</dt><dd>12층</dd></div>
+      </dl>
     </header>
-    <div class="suite-box">
-      <figure><img src="../assets/2027/img/adora-cabin.jpg" alt="아도라 메디테라니아호 객실" loading="lazy"></figure>
-      <ol class="suite-list"><li><span class="num">01</span><div><b>객실 버틀러 서비스</b><span>전담 버틀러의 세심한 케어</span></div></li><li><span class="num">02</span><div><b>무제한 주류 · 인터넷 5GB</b><span>바다 위에서도 자유롭게</span></div></li><li><span class="num">03</span><div><b>우선 승·하선 · VIP 라운지</b><span>기다림 없이, 여유롭게</span></div></li><li><span class="num">04</span><div><b>선상 팁 · 일본 국제관광세 포함</b><span>추가 비용 없는 올인클루시브</span></div></li><li><span class="num">05</span><div><b>웰컴 패키지 &amp; 식음료</b><span>승선 순간부터 특별한 환영</span></div></li><li><span class="num">06</span><div><b>사우나 무제한 · 공연장 VIP석</b><span>휴식도 무대도 가장 좋은 자리</span></div></li><li><span class="num">07</span><div><b>프리미엄 단독 기항지 관광</b><span>스위트 고객만의 특별 코스</span></div></li></ol>
+    <div class="gal">
+      <figure class="wide"><img src="../assets/charter/ship-day.jpg" alt="푸른 바다를 항해하는 아도라 메디테라니아호" loading="lazy"><figcaption>아도라 메디테라니아호 · 선외 전경</figcaption></figure>
+      <figure><img src="../assets/charter/atrium.jpg" alt="아도라 메디테라니아호 그랜드 아트리움의 나선 계단" loading="lazy"><figcaption>그랜드 아트리움</figcaption></figure>
+      <figure><img src="../assets/charter/dining.jpg" alt="바다가 보이는 아도라 메디테라니아호 정찬 레스토랑" loading="lazy"><figcaption>정찬 레스토랑</figcaption></figure>
+    </div>
+    <ul class="life">
+      <li><span class="life-cap">DINING</span><b>다이닝</b><p>바다를 마주한 정찬 레스토랑과 뷔페 레스토랑에서 아침부터 저녁까지. 매일 바뀌는 메뉴가 여행의 기분을 이어갑니다.</p></li>
+      <li><span class="life-cap">ENTERTAINMENT</span><b>엔터테인먼트</b><p>대극장의 화려한 공연과 라운지·바의 라이브. 저녁이 끝나도 배 위의 밤은 계속됩니다.</p></li>
+      <li><span class="life-cap">RELAX</span><b>선상 위 나만의 휴양지</b><p>노을을 마주한 수영장과 자쿠지, 스파와 피트니스센터까지. 아무것도 하지 않는 하루가 가장 좋은 일정이 됩니다.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="csec alt" id="itinerary">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">ITINERARY · 1항차 2027. 5. 17 ~ 5. 22</p>
+      <h2 class="sec-title">가장 좋은 계절,<br>가장 아름다운 <b>두 도시</b>를 골랐습니다</h2>
+      <p class="sec-sub">5박 6일 · 부산 출도착 · 나가사키 · 상해</p>
+    </header>
+    <ol class="itin">
+      <li><span class="d">5. 17<em>월요일</em></span><span class="p">부산</span><span class="t">설렘 가득한 승선, 항해의 시작</span></li>
+      <li><span class="d">5. 18<em>화요일</em></span><span class="p">나가사키</span><span class="t">항구 도시의 이국적 정취</span></li>
+      <li class="sea"><span class="d">5. 19<em>수요일</em></span><span class="p sea">전일 해상</span><span class="t">바다 위에서 보내는 온전한 하루</span></li>
+      <li><span class="d">5. 20<em>목요일</em></span><span class="p">상해</span><span class="t">동양의 파리, 화려한 와이탄</span></li>
+      <li class="sea"><span class="d">5. 21<em>금요일</em></span><span class="p sea">전일 해상</span><span class="t">선상 프로그램과 함께</span></li>
+      <li><span class="d">5. 22<em>토요일</em></span><span class="p">부산</span><span class="t">6일의 항해를 마치며 하선</span></li>
+    </ol>
+    <p class="itin-note"><b>2항차</b> 2027년 10월 8일(금) 부산 출항 · 5박 6일 <span>·</span> 기항지와 상세 일정은 예약 상담 시 안내드립니다</p>
+  </div>
+</section>
+
+<section class="csec" id="cabin">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">CABIN &amp; FARE</p>
+      <h2 class="sec-title">방이 달라지면, <b>여행의 깊이</b>도 달라집니다</h2>
+      <p class="sec-sub">상품코드 FAQP00Z0* · 1인 요금 · 2인 1실 기준 · 정가</p>
+    </header>
+    <div class="cabin-grid">
+      <article class="cabin">
+        <figure><img src="../assets/charter/cabin-inside.jpg" alt="아도라 메디테라니아호 인사이드 객실" loading="lazy"></figure>
+        <div class="cabin-body">
+          <h3 class="cabin-name">인사이드</h3>
+          <p class="cabin-line">바다 전망이 없는, 아늑하고 합리적인 객실</p>
+          <p class="cabin-floor"><b>객실 위치</b> 클래식&nbsp;1·4~6층 · 프리미엄&nbsp;7~8층 · 윈도우&nbsp;4층</p>
+          <p class="cabin-price"><span>1인 · 2인 1실</span>1,790,000<small>원~</small></p>
+        </div>
+      </article>
+      <article class="cabin">
+        <figure><img src="../assets/charter/cabin-oceanview.jpg" alt="아도라 메디테라니아호 오션뷰 객실" loading="lazy"></figure>
+        <div class="cabin-body">
+          <h3 class="cabin-name">오션뷰</h3>
+          <p class="cabin-line">열려 있는 창문 너머로 펼쳐지는 바다</p>
+          <p class="cabin-floor"><b>객실 위치</b> 클래식 1층</p>
+          <p class="cabin-price"><span>1인 · 2인 1실</span>2,190,000<small>원~</small></p>
+        </div>
+      </article>
+      <article class="cabin">
+        <figure><img src="../assets/charter/cabin-balcony.jpg" alt="아도라 메디테라니아호 발코니 객실" loading="lazy"></figure>
+        <div class="cabin-body">
+          <h3 class="cabin-name">발코니</h3>
+          <p class="cabin-line">개인 발코니에서 탁 트인 바다를, 나만의 테라스로</p>
+          <p class="cabin-floor"><b>객실 위치</b> 파셜뷰&nbsp;5층 · 클래식&nbsp;4~6층 · 프리미엄&nbsp;7~8층</p>
+          <p class="cabin-price"><span>1인 · 2인 1실</span>2,390,000<small>원~</small></p>
+        </div>
+      </article>
+      <article class="cabin">
+        <figure><img src="../assets/charter/cabin-suite.jpg" alt="아도라 메디테라니아호 하이클래스 스위트 객실" loading="lazy"></figure>
+        <div class="cabin-body">
+          <h3 class="cabin-name">하이클래스 스위트</h3>
+          <p class="cabin-line">넓은 공간과 발코니를 갖춘 최상위 객실 · 약 150만 원 상당 혜택</p>
+          <p class="cabin-floor"><b>객실 위치</b> 미니스위트&nbsp;4~8층 · 스위트&nbsp;6층 · 파노라마스위트&nbsp;4~8층 · 그랜드스위트&nbsp;7층</p>
+          <p class="cabin-price"><span>1인 · 2인 1실</span>4,290,000<small>원~</small></p>
+        </div>
+      </article>
+    </div>
+    <div class="suite-rate">
+      <table>
+        <caption>하이클래스 스위트 객실별 정가</caption>
+        <thead><tr><th scope="col">스위트 타입</th><th scope="col">객실 위치</th><th scope="col" style="text-align:right">1인 요금</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">미니스위트</th><td>4~8층</td><td class="price-cell">4,290,000<small>원~</small></td></tr>
+          <tr><th scope="row">스위트</th><td>6층</td><td class="price-cell">5,090,000<small>원~</small></td></tr>
+          <tr><th scope="row">그랜드스위트</th><td>7층</td><td class="price-cell">5,290,000<small>원~</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="cabin-notes">
+      <li>성인 1인 기준 · 2인 1실 요금이며, 한 객실에 성인 최대 3인까지 이용 가능합니다.</li>
+      <li>3~4번째 승객 요금은 성인 2인과 동일 객실을 사용하는 조건입니다.</li>
+      <li>파노라마스위트는 잔여 객실에 따라 예약 상담 시 안내드립니다. 자세한 객실 등급과 위치도 상담 시 확인하실 수 있습니다.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="csec dark" id="suite">
+  <div class="wrap">
+    <div class="suite-band">
+      <div class="sb-in">
+        <p class="eyebrow">HIGH-CLASS SUITE</p>
+        <h3><em>하이클래스 스위트</em>로<br>더 깊은 6일</h3>
+        <p class="sb-sub">약 150만 원 상당의 프리미엄 혜택을 추가 비용 없이. 버틀러부터 전용 기항지 관광까지, 승선하는 순간부터 하선할 때까지 다릅니다.</p>
+        <p class="sb-price"><b>4,290,000</b>원~ <span style="font-size:15.5px;color:rgba(255,255,255,.7)">· 1인 · 2인 1실</span></p>
+      </div>
+      <figure><img src="../assets/charter/cabin-suite.jpg" alt="아도라 메디테라니아호 하이클래스 스위트 객실" loading="lazy"></figure>
+    </div>
+    <ol class="suite-grid">
+      <li><span class="num">01</span><div><b>객실 버틀러 서비스</b><span>전담 버틀러의 세심한 케어</span></div></li>
+      <li><span class="num">02</span><div><b>웰컴 패키지 &amp; 식음료</b><span>승선 순간부터 특별한 환영</span></div></li>
+      <li><span class="num">03</span><div><b>사우나 무제한 이용</b><span>바다를 마주한 온전한 휴식</span></div></li>
+      <li><span class="num">04</span><div><b>우선 승·하선 · VIP 라운지</b><span>기다림 없이, 여유롭게</span></div></li>
+      <li><span class="num">05</span><div><b>공연장 VIP 전용 좌석</b><span>가장 좋은 자리에서 가장 가까이</span></div></li>
+      <li><span class="num">06</span><div><b>프리미엄 주류 무제한 · 선내 인터넷</b><span>바다 위에서도 자유롭게</span></div></li>
+      <li><span class="num">07</span><div><b>프리미엄 기항지 관광 포함</b><span>스위트 고객만의 특별 코스</span></div></li>
+      <li><span class="num">08</span><div><b>선상 팁 · 일본 국제관광세 포함</b><span>추가 비용 없는 올인클루시브</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="csec" id="stage">
+  <div class="wrap">
+    <div class="stage">
+      <img src="../assets/charter/stage.jpg" alt="아도라 메디테라니아호 선상 공연" loading="lazy">
+      <div class="st-veil" aria-hidden="true"></div>
+      <div class="stage-in">
+        <p class="eyebrow">ONBOARD STAGE</p>
+        <h3>매일 밤, <em>바다 위의 무대</em></h3>
+        <p><b>에녹 등</b> 단독 선상 콘서트부터 손님이 주인공이 되는 <b>'모두의 선상 보이스'</b>까지. 객석에서 즐기고, 무대에서 기억하세요. 5박 6일 내내 축제는 계속됩니다.</p>
+        <ul class="stage-chips"><li>단독 선상 콘서트</li><li>모두의 선상 보이스</li><li>테마파티 &amp; 라이브</li></ul>
+        <p class="stage-note">출연진과 공연 라인업은 확정되는 대로 순차 공개됩니다.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="csec alt" id="care">
+<section class="csec alt" id="port">
   <div class="wrap">
-    <header class="csec-head">
-      <p class="eyebrow">MODE CARE</p>
-      <h2 class="csec-title">모두투어 고객 전용 <b>케어 서비스</b></h2>
-      <p class="csec-sub">승선부터 하선까지, 익숙한 언어로 함께합니다</p>
+    <header class="sec-head">
+      <p class="eyebrow">PORT OF CALL</p>
+      <h2 class="sec-title">배에서 내려 걷는 두 도시,<br><b>나가사키 · 상해</b></h2>
+      <p class="sec-sub">한국인 전문 인솔자와 함께, 언어 걱정 없는 기항지 시간</p>
     </header>
-    <div class="care-grid"><div class="care"><b>전문 인솔자 동행</b><span>승선부터 하선까지 든든하게</span></div><div class="care"><b>한국인 승무원 상주</b><span>주요 데스크에서 한국어로</span></div><div class="care"><b>한국어 선상 신문</b><span>매일 신문과 안내문 제공</span></div></div>
+    <div class="ports">
+      <article class="port">
+        <img src="../assets/charter/port-nagasaki.jpg" alt="나가사키 후이텐보스 운하" loading="lazy">
+        <div class="pt-veil" aria-hidden="true"></div>
+        <div class="pt-in">
+          <p class="pt-cap">JAPAN</p>
+          <h3>나가사키</h3>
+          <p class="pt-line">항구 도시의 이국적 정취</p>
+          <p>운하를 따라 늘어선 서양식 건물과 꽃, 언덕 위에서 내려다보는 항구의 풍경. 일본 속 작은 유럽이라 불리는 거리에서 반나절의 여유를 즐겨 보세요.</p>
+        </div>
+      </article>
+      <article class="port">
+        <img src="../assets/charter/port-shanghai.jpg" alt="상해 와이탄 야경" loading="lazy">
+        <div class="pt-veil" aria-hidden="true"></div>
+        <div class="pt-in">
+          <p class="pt-cap">CHINA</p>
+          <h3>상해</h3>
+          <p class="pt-line">동양의 파리, 화려한 와이탄</p>
+          <p>황포강을 사이에 두고 백년의 건축과 푸둥의 스카이라인이 마주 봅니다. 해가 지면 와이탄의 불빛이 강 위로 길게 번지는, 여행의 하이라이트.</p>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="csec" id="cabins">
+<section class="csec" id="benefit">
   <div class="wrap">
-    <header class="csec-head">
-      <p class="eyebrow">CABIN &amp; FARE</p>
-      <h2 class="csec-title">방이 달라지면, <b>여행의 깊이</b>도 달라집니다</h2>
-      <p class="csec-sub">상품코드 FAQP00Z0* · 객실 타입별 판매 요금</p>
-    </header>
-    <div class="cabin-grid"><div class="cabin"><span class="cabin-name">인사이드</span><span class="cabin-desc">아늑하고 합리적인 선택</span><span class="cabin-price">1,790,000<small>원~</small></span></div><div class="cabin"><span class="cabin-name">오션뷰</span><span class="cabin-desc">창 너머 펼쳐지는 바다</span><span class="cabin-price">2,190,000<small>원~</small></span></div><div class="cabin"><span class="cabin-name">발코니</span><span class="cabin-desc">나만의 테라스와 바다</span><span class="cabin-price">2,390,000<small>원~</small></span></div><div class="cabin"><span class="cabin-name">하이클래스 스위트</span><span class="cabin-desc">약 150만 원 상당 혜택</span><span class="cabin-price">4,290,000<small>원~</small></span></div></div>
-    <p class="cabin-note">1인 · 2인 1실 기준</p>
+    <div class="benefit">
+      <p class="eyebrow">EARLY BIRD</p>
+      <h3>1월까지, <b>최대 40만 원</b></h3>
+      <p class="bn-sub">조기예약 특별 프로모션 · 선착순 한정. 지금 예약할수록 유리합니다.</p>
+      <ul class="bn-rows">
+        <li><span class="bn-cap">혜택</span><b>최대 40만 원 할인</b><span>객실 타입에 따라 할인 금액이 다릅니다</span></li>
+        <li><span class="bn-cap">적용</span><b>동일 객실 2인까지</b><span>한 객실에 함께 예약하는 2인 기준</span></li>
+        <li><span class="bn-cap">기간</span><b>1월 예약분까지</b><span>선착순 마감 시 조기 종료</span></li>
+      </ul>
+      <ul class="io">
+        <li class="in"><span class="io-cap">포함</span>전 일정 <b>선상 식사</b> · 선상 프로그램 · 스위트 고객은 <b>선상 팁·일본 국제관광세</b>까지</li>
+        <li class="out"><span class="io-cap">불포함</span>선상 팁 <b>700 HKD</b> · 일본 국제관광세 <b>3,000엔</b> (스위트 고객 제외)</li>
+      </ul>
+      <ul class="care">
+        <li><b>전문 인솔자 동행</b><span>승선부터 하선까지 든든하게</span></li>
+        <li><b>한국인 승무원 상주</b><span>주요 데스크에서 한국어로</span></li>
+        <li><b>한국어 선상 신문</b><span>매일 신문과 안내문 제공</span></li>
+      </ul>
+      <p class="disclaimer">가격·혜택·잔여 객실은 예약 시점에 따라 달라질 수 있습니다. 상품코드 FAQP00Z0* 기준이며, 자세한 조건은 예약 상담 시 안내드립니다.</p>
+    </div>
   </div>
 </section>
 
-<section class="cta-panel">
+<section class="cta">
   <div class="wrap">
-    <h2>2027년, 모두투어와 함께하는 <b>5박 6일</b></h2>
-    <p>2027년 5월 17일과 10월 8일 · 부산 출도착 · 나가사키 · 상해</p>
-    <a class="link-pin" href="https://www.modetour.com/promotion/1466" target="_blank" rel="noopener">자세히 보기 <i>→</i></a><br>
-    <a class="back-hub" href="../">통합 크루즈 기획전으로 돌아가기</a>
+    <h2>2027년, 모두투어와 함께하는<br><b>5박 6일</b></h2>
+    <p>2027년 5월 17일과 10월 8일 · 부산 출도착 · 나가사키 · 상해 · 아도라 메디테라니아호</p>
+    <div class="cta-links">
+      <a class="btn-solid" href="https://www.modetour.com/promotion/1466" target="_blank" rel="noopener">자세히 보기 →</a>
+      <a class="btn-line" href="#cabin">객실 요금 다시 보기</a>
+    </div>
+    <br><a class="back-hub" href="../">통합 크루즈 기획전으로 돌아가기</a>
   </div>
 </section>
+
 <script>
 (function(){
-  var vids=[].slice.call(document.querySelectorAll('video.lz'));
-  function start(v){ if(!v.getAttribute('src')){v.setAttribute('src',v.getAttribute('data-src'));} var p=v.play(); if(p&&p.catch){p.catch(function(){});} }
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
-      if(e.isIntersecting){start(v);} else if(!v.paused){v.pause();}
-    });},{rootMargin:'360px 0px'});
-    vids.forEach(function(v){io.observe(v);});
-  } else { vids.forEach(start); }
-
   var links=[].slice.call(document.querySelectorAll('.gnav a[href^="#"]'));
   var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
   var nav=document.querySelector('.gnav');
