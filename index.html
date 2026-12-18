@@ -428,8 +428,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
  background:linear-gradient(to top,#0B3149 0%,rgba(11,49,73,.97) 10%,rgba(11,49,73,.72) 34%,rgba(11,49,73,.34) 64%,rgba(11,49,73,0) 100%)}
 .split .vbody{display:flex;flex-direction:column;justify-content:center;padding:32px 34px}
 .split .vk{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.split .vk .pship{font-size:13.5px;color:#007DDA}
-.split .code{color:#002481;background:#EDFAFF;border-color:#CFE6F5}
+.vk.ink{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.vk.ink .pship{font-size:13.5px;color:#007DDA}
+.vk.ink .code,.split .code{color:#002481;background:#EDFAFF;border-color:#CFE6F5}
+.disney .pname{margin-top:12px;font-size:28px}
+.disney .vlead{margin-top:10px;font-size:20px}
 .split .pname{margin-top:14px}
 .split .pports{font-size:15px}
 
@@ -689,17 +692,15 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
             </article>
           </div>
 
-          <article class="wcard" style="margin-top:24px">
+          <article class="wcard disney" style="margin-top:24px">
             <div class="vmedia">
               <img src="assets/2027/img/disney.jpg" alt="미키마우스와 함께한 디즈니 어드벤처호" loading="lazy">
-              <div class="vcover">
-                <p class="vk">DISNEY CRUISE LINE · 대한항공 · <b>디즈니 어드벤처호</b><span class="code">FAQA21KE</span></p>
-                <p class="vt">디즈니 어드벤처호 싱가포르 크루즈<span>6일</span></p>
-                <p class="vp">싱가포르 1박 · 전일 해상 · 오션 베란다</p>
-              </div>
             </div>
             <div class="vbody">
+              <p class="vk ink"><span class="pship">DISNEY CRUISE LINE · 대한항공 · 디즈니 어드벤처호</span><span class="code">FAQA21KE</span></p>
+              <h3 class="pname">디즈니 어드벤처호 싱가포르 크루즈<span>6일</span></h3>
               <p class="vlead">아시아 최초, 바다 위 디즈니의 마법</p>
+              <p class="pports">싱가포르 1박 · 전일 해상 · 오션 베란다</p>
               <dl class="specs4"><div><dt>총 톤수</dt><dd>208,108톤</dd></div><div><dt>승선 정원</dt><dd>4,222명</dd></div><div><dt>총 층수</dt><dd>19층</dd></div><div><dt>길이</dt><dd>343M</dd></div></dl>
               <ul class="perks4"><li><b>오션 베란다 발코니 객실</b><span>바다 위 디즈니만의 프라이빗 공간</span></li><li><b>7대 테마 &amp; 선상 어트랙션</b><span>디즈니·픽사·마블, 브로드웨이 쇼까지</span></li><li><b>대한항공 직항 &amp; 싱가포르 <span class="nowrap">1박</span></b><span>오키드 호텔 숙박으로 여유롭게</span></li><li><b>자유여행 &amp; 전일 해상 휴양</b><span>일정 구애 없이 가족 페이스로</span></li></ul>
             </div>
